@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "updated": "2026-12-08T10:36:46.073Z",
+  "note": "Per-platform latest; versions are independent.",
+  "channels": {
+    "windows-x86_64": {
+      "product": "desktop",
+      "version": "0.4.9",
+      "min_version": "0.3.38",
+      "url": "https://yachihu.cn/releases/desktop/GGRemote_0.4.9_x64-setup.exe",
+      "signature": "jNGSe7xPIj7/1hN7h5aYCQt8gVUTet0RcaUYShsvU1JFg5+ObREgMwcKo4BqWAX+a3+JgELr6P9Zew6BEe0qDg==",
+      "sha256": "dbe97b68d44a3a10de83e586f1c452fdb21056a4986c39f71b66f23c5aaa5f45",
+      "size": 314424888,
+      "notes": "v0.4.9：macOS VideoToolbox 编码增加 2s 超时保护与自动重建、补齐 Intel Mac 原生层位置查询；Windows 新增多 GPU DXGI 按适配器池化采集与跨卡安全回退、MediaFoundation DXVA/H.264 主控硬件解码，并将 gg-rtc I420 显示通道升级为零拷贝异步 30fps。",
+      "pub_date": "2026-12-08T10:36:46.073Z",
+      "upgrade": "ota"
+    },
+    "darwin-aarch64": {
+      "product": "desktop",
+      "version": "0.4.9",
+      "min_version": "0.3.38",
+      "url": "https://yachihu.cn/releases/desktop/GGRemote_0.4.9_aarch64.dmg",
+      "signature": "dY8cblDifmZ3W0KhW+3LuNgKF5mR+Y1xOZ9oEMXrhY1NbpQ5D13gqFXiwtSYYG9L0RYs/vJ7psjFaXxenpSlAw==",
+      "sha256": "4fb03b051a027ab10d5377ef637a6afbef2a244532c8f9feee3b67b6e7ed1a8f",
+      "size": 22445092,
+      "notes": "v0.4.9：macOS VideoToolbox 编码增加 2s 超时保护与自动重建、补齐 Intel Mac 原生层位置查询；Windows 新增多 GPU DXGI 按适配器池化采集与跨卡安全回退、MediaFoundation DXVA/H.264 主控硬件解码，并将 gg-rtc I420 显示通道升级为零拷贝异步 30fps。",
+      "pub_date": "2026-12-08T10:06:03.959Z",
+      "upgrade": "ota"
+    },
+    "android-arm64": {
+      "product": "mobile",
+      "version": "0.4.8",
+      "min_version": "0.3.12",
+      "url": "https://yachihu.cn/releases/GGRemote-android.apk",
+      "notes": "v0.4.8：修复 Android 老版本 WebView 兼容、Chrome 97 SDP 协商与已结束房间信令重连问题。",
+      "pub_date": "2026-12-08T08:29:57.461Z",
+      "upgrade": "apk",
+      "version_code": 4008,
+      "signer_sha256": "91913e69cbb4458e544e20393b23693a1431916e5d0923b610c822897100110b"
+    },
+    "ios": {
+      "product": "mobile",
+      "available": false,
+      "message": "App Store / TestFlight 安装入口待开放"
+    }
+  }
+}
