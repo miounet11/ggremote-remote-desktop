@@ -3,7 +3,9 @@
 ## 1. 下载安装包
 
 - **版本**：`v0.4.8`（`versionCode: 4008`，约 `10.0 MB`，支持 Android 8.0+ ARM64 设备，16 KiB 内存页对齐）
-- **官网国内直链**：[https://yachihu.cn/releases/GGRemote-android.apk](https://yachihu.cn/releases/GGRemote-android.apk)
+- **国内高速直链**：[https://s3.inping.com/ggremote/mobile/GGRemote-android-0.4.8.apk](https://s3.inping.com/ggremote/mobile/GGRemote-android-0.4.8.apk)
+- **全球 CDN 加速**：[https://downapp.zippdesk.com/ggremote/mobile/GGRemote-android-0.4.8.apk](https://downapp.zippdesk.com/ggremote/mobile/GGRemote-android-0.4.8.apk)
+- **官网源站直链**：[https://yachihu.cn/releases/GGRemote-android.apk](https://yachihu.cn/releases/GGRemote-android.apk)
 - **GitHub Releases**：[https://github.com/miounet11/ggremote-remote-desktop/releases/download/v0.4.9/GGRemote-android.apk](https://github.com/miounet11/ggremote-remote-desktop/releases/download/v0.4.9/GGRemote-android.apk)
 
 ## 2. 校验安装包与签名

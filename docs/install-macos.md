@@ -4,7 +4,9 @@
 
 - **系统要求**：macOS 13.0 Ventura 及以上版本（Apple Silicon M1 / M2 / M3 / M4）
   > 注：GG远程 macOS 版采用原生 ScreenCaptureKit 屏幕流采集与 VideoToolbox 硬件编解码引擎，最低系统要求为 macOS 13.0。
-- **官网国内直链**：[https://yachihu.cn/releases/desktop/GGRemote_0.4.9_aarch64.dmg](https://yachihu.cn/releases/desktop/GGRemote_0.4.9_aarch64.dmg)
+- **国内高速直链**：[https://s3.inping.com/ggremote/desktop/GGRemote_0.4.9_aarch64.dmg](https://s3.inping.com/ggremote/desktop/GGRemote_0.4.9_aarch64.dmg)
+- **全球 CDN 加速**：[https://downapp.zippdesk.com/ggremote/desktop/GGRemote_0.4.9_aarch64.dmg](https://downapp.zippdesk.com/ggremote/desktop/GGRemote_0.4.9_aarch64.dmg)
+- **官网源站直链**：[https://yachihu.cn/releases/desktop/GGRemote_0.4.9_aarch64.dmg](https://yachihu.cn/releases/desktop/GGRemote_0.4.9_aarch64.dmg)
 - **GitHub Releases**：[https://github.com/miounet11/ggremote-remote-desktop/releases/download/v0.4.9/GGRemote_0.4.9_aarch64.dmg](https://github.com/miounet11/ggremote-remote-desktop/releases/download/v0.4.9/GGRemote_0.4.9_aarch64.dmg)
 
 在终端（Terminal）校验 SHA-256 与 Apple 公证签名：

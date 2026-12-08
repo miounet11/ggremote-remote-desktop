@@ -4,7 +4,9 @@
 
 请从以下任意官方渠道下载 `GGRemote_0.4.9_x64-setup.exe`（`299.8 MB`，已内置 WebView2 运行时与静态 C++ 运行库，无需额外安装组件）：
 
-- **官网国内直链**：[https://yachihu.cn/releases/desktop/GGRemote_0.4.9_x64-setup.exe](https://yachihu.cn/releases/desktop/GGRemote_0.4.9_x64-setup.exe)
+- **国内高速直链**：[https://s3.inping.com/ggremote/desktop/GGRemote_0.4.9_x64-setup.exe](https://s3.inping.com/ggremote/desktop/GGRemote_0.4.9_x64-setup.exe)
+- **全球 CDN 加速**：[https://downapp.zippdesk.com/ggremote/desktop/GGRemote_0.4.9_x64-setup.exe](https://downapp.zippdesk.com/ggremote/desktop/GGRemote_0.4.9_x64-setup.exe)
+- **官网源站直链**：[https://yachihu.cn/releases/desktop/GGRemote_0.4.9_x64-setup.exe](https://yachihu.cn/releases/desktop/GGRemote_0.4.9_x64-setup.exe)
 - **GitHub Releases**：[https://github.com/miounet11/ggremote-remote-desktop/releases/download/v0.4.9/GGRemote_0.4.9_x64-setup.exe](https://github.com/miounet11/ggremote-remote-desktop/releases/download/v0.4.9/GGRemote_0.4.9_x64-setup.exe)
 
 在 PowerShell 中验证 SHA-256 与 EV 数字签名：
