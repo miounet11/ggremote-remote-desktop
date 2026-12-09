@@ -1,5 +1,9 @@
 # 版本更新日志 / Release Changelog
 
+## [0.4.10] - 2026-12-09（Desktop: Windows & macOS）
+- **Windows 原生 D3D11/DXGI 渲染层**：新增 `win_display_layer` 硬件加速渲染通道，消除二次 CPU JPEG 编解码开销，大幅提升远控帧率与画面流畅度。
+- **低延迟二进制输入通道与多镜像下载优化**：优化鼠标键盘端到端响应速度，完善官网四线路镜像并发探测回退与桌面端更新器连接超时控制。
+
 ## [0.4.9] - 2026-12-08（Desktop: Windows & macOS）
 - **macOS VideoToolbox 超时自愈与 Intel 兼容**：为 H.264 / H.265 异步编码新增 `2s` 超时保护与会话自动重建，降低息屏或显卡切换场景下的卡死风险；补齐 Intel Mac (`x86_64`) 原生渲染层位置查询支持。
 - **Windows 多 GPU DXGI 池化采集与 MediaFoundation 硬件解码**：支持多显卡设备按适配器 LUID 池化采集与跨卡安全切换；新增 Windows MediaFoundation H.264（DXVA / 系统内存 NV12）主控硬件解码并在异常时自动平滑回退 OpenH264。
