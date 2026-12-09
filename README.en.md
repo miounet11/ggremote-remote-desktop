@@ -7,8 +7,9 @@
 **Direct P2P First · End-to-End Encrypted · Windows / macOS / Android · Zero Ads**
 
 [![Desktop](https://img.shields.io/badge/Desktop-v0.4.10-2563eb?style=flat-square)](https://github.com/miounet11/ggremote-remote-desktop/releases/latest)
-[![Android](https://img.shields.io/badge/Android-v0.4.8-16a34a?style=flat-square)](https://github.com/miounet11/ggremote-remote-desktop/releases/latest)
-[![Platforms](https://img.shields.io/badge/Platforms-Windows%20%7C%20macOS%20%7C%20Android-0f172a?style=flat-square)](#official-downloads)
+[![Android](https://img.shields.io/badge/Android-v0.4.10-16a34a?style=flat-square)](https://github.com/miounet11/ggremote-remote-desktop/releases/latest)
+[![iOS](https://img.shields.io/badge/iOS-v0.4.10_TestFlight-0284c7?style=flat-square)](https://testflight.apple.com/join/jJmnGWFp)
+[![Platforms](https://img.shields.io/badge/Platforms-Windows%20%7C%20macOS%20%7C%20Android%20%7C%20iOS-0f172a?style=flat-square)](#official-downloads)
 [![E2EE](https://img.shields.io/badge/Security-End--to--End%20Encrypted-7c3aed?style=flat-square)](docs/security.md)
 [![Website](https://img.shields.io/badge/Website-yachihu.cn-0284c7?style=flat-square)](https://yachihu.cn/)
 
@@ -36,8 +37,8 @@ Four official mirrors are available — all serving identical, code-signed packa
 | :--- | :---: | :--- | :---: | :--- | :--- |
 | **Windows (x64)** | `v0.4.10` | Windows 10 / 11 (64-bit, self-contained runtime) | `299.9 MB` (`314,438,328` B) | [China Direct](https://s3.inping.com/ggremote/desktop/GGRemote_0.4.10_x64-setup.exe) · [Global CDN](https://downapp.zippdesk.com/ggremote/desktop/GGRemote_0.4.10_x64-setup.exe) · [Official](https://yachihu.cn/releases/desktop/GGRemote_0.4.10_x64-setup.exe) · [GitHub](https://github.com/miounet11/ggremote-remote-desktop/releases/download/v0.4.10/GGRemote_0.4.10_x64-setup.exe) | EV Dual-Signed (DigiCert Timestamp) · [SHA-256](CHECKSUMS.txt) |
 | **macOS (Apple Silicon)** | `v0.4.10` | macOS 13.0 Ventura or later (M1–M4) | `21.4 MB` (`22,457,285` B) | [China Direct](https://s3.inping.com/ggremote/desktop/GGRemote_0.4.10_aarch64.dmg) · [Global CDN](https://downapp.zippdesk.com/ggremote/desktop/GGRemote_0.4.10_aarch64.dmg) · [Official](https://yachihu.cn/releases/desktop/GGRemote_0.4.10_aarch64.dmg) · [GitHub](https://github.com/miounet11/ggremote-remote-desktop/releases/download/v0.4.10/GGRemote_0.4.10_aarch64.dmg) | Apple Developer ID + Notarized & Stapled · [SHA-256](CHECKSUMS.txt) |
-| **Android (ARM64)** | `v0.4.8` | Android 8.0+ (Chrome 79+ WebView compatible) | `10.0 MB` (`10,435,106` B) | [China Direct](https://s3.inping.com/ggremote/mobile/GGRemote-android-0.4.8.apk) · [Global CDN](https://downapp.zippdesk.com/ggremote/mobile/GGRemote-android-0.4.8.apk) · [Official](https://yachihu.cn/releases/GGRemote-android.apk) · [GitHub](https://github.com/miounet11/ggremote-remote-desktop/releases/download/v0.4.9/GGRemote-android.apk) | APK v2 + v3 Signed · 16 KiB Aligned · [SHA-256](CHECKSUMS.txt) |
-| **iOS / iPadOS** | — | iPhone / iPad | — | App Store / TestFlight coming soon | [Status](https://yachihu.cn/download) |
+| **Android (ARM64)** | `v0.4.10` | Android 8.0+ (Chrome 79+ WebView compatible) | `10.0 MB` (`10,435,106` B) | [China Direct](https://s3.inping.com/ggremote/mobile/GGRemote-android-0.4.10.apk) · [Global CDN](https://downapp.zippdesk.com/ggremote/mobile/GGRemote-android-0.4.10.apk) · [Official](https://yachihu.cn/releases/GGRemote-android.apk) · [GitHub](https://github.com/miounet11/ggremote-remote-desktop/releases/download/v0.4.10/GGRemote-android.apk) | APK v2 + v3 Signed · 16 KiB Aligned · [SHA-256](CHECKSUMS.txt) |
+| **iOS / iPadOS** | `v0.4.10` | iOS / iPadOS 13.0+ | In Apple Review | [TestFlight Beta](https://testflight.apple.com/join/jJmnGWFp) · [App Store](https://apps.apple.com/app/id6798157639) | Apple Official Distribution · [Guide](https://yachihu.cn/releases/ios-guide.html) |
 
 ---
 
@@ -75,7 +76,7 @@ shasum -a 256 GGRemote_0.4.9_aarch64.dmg
 # Expected: 4fb03b051a027ab10d5377ef637a6afbef2a244532c8f9feee3b67b6e7ed1a8f
 
 shasum -a 256 GGRemote-android.apk
-# Expected: 3f33a7fbf003b2cc23988d97f57f939d5af40ae4570e5ef8789f506b59064743
+# Expected: 7ec22f08be2dcccde8be3ba0cf4603adb33e9b8bc9dde0e2438afbdf3bb425a1
 ```
 
 ---

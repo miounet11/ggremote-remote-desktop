@@ -8,6 +8,6 @@
 # macOS Apple Silicon DMG v0.4.10 (Apple Developer ID Team 2B7JZ4N26U, Notarized & Stapled)
 0d45f0b10e7b2877cf7b02be5914dd2fda132f3e7ae8b77177feb53dd920cda8  GGRemote_0.4.10_aarch64.dmg
 #
-# Android ARM64 APK v0.4.8 (versionCode 4008, 16 KiB aligned, APK Signature v2+v3)
+# Android ARM64 APK v0.4.10 (versionCode 4010, 16 KiB aligned, APK Signature v2+v3)
 #   APK Signing Certificate SHA-256: 91913e69cbb4458e544e20393b23693a1431916e5d0923b610c822897100110b
-3f33a7fbf003b2cc23988d97f57f939d5af40ae4570e5ef8789f506b59064743  GGRemote-android.apk
+7ec22f08be2dcccde8be3ba0cf4603adb33e9b8bc9dde0e2438afbdf3bb425a1  GGRemote-android.apk

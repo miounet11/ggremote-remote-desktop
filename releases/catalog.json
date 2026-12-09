@@ -73,19 +73,19 @@
     },
     "android-arm64": {
       "product": "mobile",
-      "version": "0.4.8",
+      "version": "0.4.10",
       "min_version": "0.3.12",
-      "url": "https://s3.inping.com/ggremote/mobile/GGRemote-android-0.4.8.apk",
+      "url": "https://s3.inping.com/ggremote/mobile/GGRemote-android-0.4.10.apk",
       "mirrors": [
         {
           "id": "s3",
           "label": "国内高速",
-          "url": "https://s3.inping.com/ggremote/mobile/GGRemote-android-0.4.8.apk"
+          "url": "https://s3.inping.com/ggremote/mobile/GGRemote-android-0.4.10.apk"
         },
         {
           "id": "r2",
           "label": "全球 CDN",
-          "url": "https://downapp.zippdesk.com/ggremote/mobile/GGRemote-android-0.4.8.apk"
+          "url": "https://downapp.zippdesk.com/ggremote/mobile/GGRemote-android-0.4.10.apk"
         },
         {
           "id": "official",
@@ -95,21 +95,24 @@
         {
           "id": "github",
           "label": "GitHub",
-          "url": "https://github.com/miounet11/ggremote-remote-desktop/releases/download/v0.4.9/GGRemote-android.apk"
+          "url": "https://github.com/miounet11/ggremote-remote-desktop/releases/download/v0.4.10/GGRemote-android.apk"
         }
       ],
-      "sha256": "3f33a7fbf003b2cc23988d97f57f939d5af40ae4570e5ef8789f506b59064743",
+      "sha256": "7ec22f08be2dcccde8be3ba0cf4603adb33e9b8bc9dde0e2438afbdf3bb425a1",
       "size": 10435106,
-      "notes": "v0.4.8：修复 Android 老版本 WebView 兼容、Chrome 97 SDP 协商与已结束房间信令重连问题。",
-      "pub_date": "2026-12-08T08:29:57.461Z",
+      "notes": "v0.4.10：同步 0.4.10 远控流畅度与低延迟协议升级，优化弱网连接恢复与多端兼容稳定性。",
+      "pub_date": "2026-12-09T15:42:00.000Z",
       "upgrade": "apk",
-      "version_code": 4008,
+      "version_code": 4010,
       "signer_sha256": "91913e69cbb4458e544e20393b23693a1431916e5d0923b610c822897100110b"
     },
     "ios": {
       "product": "mobile",
-      "available": false,
-      "message": "App Store / TestFlight 安装入口待开放"
+      "version": "0.4.10",
+      "url": "https://testflight.apple.com/join/jJmnGWFp",
+      "notes": "v0.4.10：支持 iPhone / iPad 远程桌面控制、多屏切换、剪贴板同步与文件传输（通过 Apple TestFlight 安装；App Store 同步审核中）。",
+      "pub_date": "2026-12-09T15:53:30.000Z",
+      "upgrade": "store_or_testflight"
     }
   }
 }

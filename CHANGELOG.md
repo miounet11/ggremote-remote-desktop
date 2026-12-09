@@ -1,6 +1,8 @@
 # 版本更新日志 / Release Changelog
 
-## [0.4.10] - 2026-12-09（Desktop: Windows & macOS）
+## [0.4.10] - 2026-12-09（Windows / macOS / Android / iOS）
+- **Android `v0.4.10` (`versionCode=4010`) 全镜像上线**：同步 0.4.10 远控流畅度与低延迟协议升级，优化弱网连接恢复与多端兼容稳定性（v2+v3 签名、16 KiB 对齐、R8 加固）。
+- **iOS `v0.4.10` (`CFBundleVersion=4010`) 提交审核与 TestFlight 公测**：完成 App Store 合规调整（移除未使用的 `voip` 后台模式与 WOL 组播权限依赖、校验审核演示账号），同步提交 App Store 审核与 TestFlight 外部公测（`https://testflight.apple.com/join/jJmnGWFp`）。
 - **Windows 原生 D3D11/DXGI 渲染层**：新增 `win_display_layer` 硬件加速渲染通道，消除二次 CPU JPEG 编解码开销，大幅提升远控帧率与画面流畅度。
 - **低延迟二进制输入通道与多镜像下载优化**：优化鼠标键盘端到端响应速度，完善官网四线路镜像并发探测回退与桌面端更新器连接超时控制。
 
