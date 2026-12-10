@@ -1,13 +1,13 @@
 # GGRemote (GG远程) Official Release SHA-256 Checksums
 # Publisher: Kunshan Xingwang Shuke Network Technology Co., Ltd. (昆山星网数科网络科技有限公司)
 #
-# Windows x64 Installer v0.4.15 (EV Dual-Signed, DigiCert Timestamp)
-#   Inner GGRemote.exe SHA-256: b5cbadeae00a6f517b4c5d5ae5881cae7790fc38921aa206bc11c0f51b3c23d5
-dd62edcf1e406ba594645272126e839c14456b17c7e9cf41fda26c6ea1954f4a  GGRemote_0.4.15_x64-setup.exe
+# Windows x64 Installer v0.4.16 (EV Dual-Signed, DigiCert Timestamp)
+#   Inner GGRemote.exe SHA-256: a6890368e1981171d2819d6722d3c6c2a131338ec6fe795df00db9fb3822e33e
+5ace39ae60d067f6403207fb33c70e0fd0d00600af625b988229a18a7652a896  GGRemote_0.4.16_x64-setup.exe
 #
-# macOS Apple Silicon DMG v0.4.15 (Apple Developer ID Team 2B7JZ4N26U, Notarized & Stapled)
-4c5ae3cde37bb1b78eee756334107be09543ad60e20903e0b5585156ebe14c45  GGRemote_0.4.15_aarch64.dmg
+# macOS Apple Silicon DMG v0.4.16 (Apple Developer ID Team 2B7JZ4N26U, Notarized & Stapled)
+7d0f4f59b3adabf685ab6815705bdf1031b1c5c344f348e301497f4f5a54b801  GGRemote_0.4.16_aarch64.dmg
 #
-# Android ARM64 APK v0.4.15 (versionCode 4015, 16 KiB aligned, APK Signature v2+v3)
+# Android ARM64 APK v0.4.16 (versionCode 4016, 16 KiB aligned, APK Signature v2+v3)
 #   APK Signing Certificate SHA-256: 91913e69cbb4458e544e20393b23693a1431916e5d0923b610c822897100110b
-966f5b0a695abe28c506c2378db71ad8cb0f8e7c41a6430f9fc4c1af125b025b  GGRemote-android.apk
+0eabb4f2c24d14613415e1abef5c868b068410dff701f7efcb301a0c1c152c37  GGRemote-android.apk

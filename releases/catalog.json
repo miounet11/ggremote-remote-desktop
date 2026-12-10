@@ -1,91 +1,91 @@
 {
   "schema": 1,
-  "updated": "2026-12-10T10:20:42.013Z",
+  "updated": "2026-12-10T12:25:39.163Z",
   "note": "Per-platform latest; versions are independent.",
   "channels": {
     "windows-x86_64": {
       "product": "desktop",
-      "version": "0.4.15",
+      "version": "0.4.16",
       "min_version": "0.3.38",
-      "url": "https://s3.inping.com/ggremote/desktop/GGRemote_0.4.15_x64-setup.exe",
-      "signature": "N9NT7iQhOEfvUap3dKCvjre6zkyvl/D2u+vVstliAYKvta/iyuao1qoH6/uwkejnpdTibCzkvJO3dx826m49Ag==",
-      "sha256": "dd62edcf1e406ba594645272126e839c14456b17c7e9cf41fda26c6ea1954f4a",
-      "size": 314480824,
-      "notes": "v0.4.15：同步升级私有网络与快捷访问中心（10.88.0.0/24 虚拟组网、设备列表虚拟 IP 直显与一键复制）、分级临时连接安全密钥、实时工作台与多屏拓扑视图、PC 修饰键防粘滞修复及 MCP 私有网络能力",
-      "pub_date": "2026-12-10T10:20:42.013Z",
+      "url": "https://s3.inping.com/ggremote/desktop/GGRemote_0.4.16_x64-setup.exe",
+      "signature": "9VopfD8FnI8sbJ3RRJsQwWtuMYDlIUxLxdanjqA0ARfFo2lbdhnnP5KCqXlA7n/C6GfVHUz+X/9s3KiLfX9ABw==",
+      "sha256": "5ace39ae60d067f6403207fb33c70e0fd0d00600af625b988229a18a7652a896",
+      "size": 314502728,
+      "notes": "v0.4.16：实时工作台新增声音反馈引擎（3 套提示音、事件范围与音量试听），AI 任务列表支持按项目目录分组折叠与一键复制路径，进一步优化系统标签净化",
+      "pub_date": "2026-12-10T12:25:39.163Z",
       "upgrade": "ota",
       "mirrors": [
         {
           "id": "s3",
           "label": "国内高速",
-          "url": "https://s3.inping.com/ggremote/desktop/GGRemote_0.4.15_x64-setup.exe"
+          "url": "https://s3.inping.com/ggremote/desktop/GGRemote_0.4.16_x64-setup.exe"
         },
         {
           "id": "official",
           "label": "官网源站",
-          "url": "https://yachihu.cn/releases/desktop/GGRemote_0.4.15_x64-setup.exe"
+          "url": "https://yachihu.cn/releases/desktop/GGRemote_0.4.16_x64-setup.exe"
         },
         {
           "id": "r2",
           "label": "全球 CDN",
-          "url": "https://downapp.zippdesk.com/ggremote/desktop/GGRemote_0.4.15_x64-setup.exe"
+          "url": "https://downapp.zippdesk.com/ggremote/desktop/GGRemote_0.4.16_x64-setup.exe"
         },
         {
           "id": "github",
           "label": "GitHub",
-          "url": "https://github.com/miounet11/ggremote-remote-desktop/releases/download/v0.4.15/GGRemote_0.4.15_x64-setup.exe"
+          "url": "https://github.com/miounet11/ggremote-remote-desktop/releases/download/v0.4.16/GGRemote_0.4.16_x64-setup.exe"
         }
       ]
     },
     "darwin-aarch64": {
       "product": "desktop",
-      "version": "0.4.15",
+      "version": "0.4.16",
       "min_version": "0.3.38",
-      "url": "https://s3.inping.com/ggremote/desktop/GGRemote_0.4.15_aarch64.dmg",
-      "signature": "ElzGbkcDr/eVxZdB0swTA24GXghCGXgaxu72S+NCTI86/Jdrxc+4YA6Yi4yPdOlWb7/QNZgFipS5WYIsf58nCA==",
-      "sha256": "4c5ae3cde37bb1b78eee756334107be09543ad60e20903e0b5585156ebe14c45",
-      "size": 22527161,
-      "notes": "v0.4.15：左侧导航与设备页新增「私有网络」独立入口，支持设备列表直接展示与复制虚拟内网 IP 及一键组网在线设备；优化实时工作台 AI CLI 会话文案净化与项目路径识别",
-      "pub_date": "2026-12-10T09:42:14.941Z",
+      "url": "https://s3.inping.com/ggremote/desktop/GGRemote_0.4.16_aarch64.dmg",
+      "signature": "Mzvh935LnMwGPw3o6T7Pi59529db3ha80jmIPsx61AWCFR0Qg15M+Ti3Bq9xkGzQb+eoouV55XE/Htbz1zvKDw==",
+      "sha256": "7d0f4f59b3adabf685ab6815705bdf1031b1c5c344f348e301497f4f5a54b801",
+      "size": 22527241,
+      "notes": "v0.4.16：实时工作台新增声音反馈引擎（3 套提示音、事件范围与音量试听），AI 任务列表支持按项目目录分组折叠与一键复制路径，进一步优化系统标签净化",
+      "pub_date": "2026-12-10T12:25:37.683Z",
       "upgrade": "ota",
       "mirrors": [
         {
           "id": "s3",
           "label": "国内高速",
-          "url": "https://s3.inping.com/ggremote/desktop/GGRemote_0.4.15_aarch64.dmg"
+          "url": "https://s3.inping.com/ggremote/desktop/GGRemote_0.4.16_aarch64.dmg"
         },
         {
           "id": "official",
           "label": "官网源站",
-          "url": "https://yachihu.cn/releases/desktop/GGRemote_0.4.15_aarch64.dmg"
+          "url": "https://yachihu.cn/releases/desktop/GGRemote_0.4.16_aarch64.dmg"
         },
         {
           "id": "r2",
           "label": "全球 CDN",
-          "url": "https://downapp.zippdesk.com/ggremote/desktop/GGRemote_0.4.15_aarch64.dmg"
+          "url": "https://downapp.zippdesk.com/ggremote/desktop/GGRemote_0.4.16_aarch64.dmg"
         },
         {
           "id": "github",
           "label": "GitHub",
-          "url": "https://github.com/miounet11/ggremote-remote-desktop/releases/download/v0.4.15/GGRemote_0.4.15_aarch64.dmg"
+          "url": "https://github.com/miounet11/ggremote-remote-desktop/releases/download/v0.4.16/GGRemote_0.4.16_aarch64.dmg"
         }
       ]
     },
     "android-arm64": {
       "product": "mobile",
-      "version": "0.4.15",
+      "version": "0.4.16",
       "min_version": "0.3.12",
-      "url": "https://s3.inping.com/ggremote/mobile/GGRemote-android-0.4.15.apk",
+      "url": "https://s3.inping.com/ggremote/mobile/GGRemote-android-0.4.16.apk",
       "mirrors": [
         {
           "id": "s3",
           "label": "国内高速",
-          "url": "https://s3.inping.com/ggremote/mobile/GGRemote-android-0.4.15.apk"
+          "url": "https://s3.inping.com/ggremote/mobile/GGRemote-android-0.4.16.apk"
         },
         {
           "id": "r2",
           "label": "全球 CDN",
-          "url": "https://downapp.zippdesk.com/ggremote/mobile/GGRemote-android-0.4.15.apk"
+          "url": "https://downapp.zippdesk.com/ggremote/mobile/GGRemote-android-0.4.16.apk"
         },
         {
           "id": "official",
@@ -95,23 +95,23 @@
         {
           "id": "github",
           "label": "GitHub",
-          "url": "https://github.com/miounet11/ggremote-remote-desktop/releases/download/v0.4.15/GGRemote-android.apk"
+          "url": "https://github.com/miounet11/ggremote-remote-desktop/releases/download/v0.4.16/GGRemote-android.apk"
         }
       ],
-      "sha256": "966f5b0a695abe28c506c2378db71ad8cb0f8e7c41a6430f9fc4c1af125b025b",
+      "sha256": "0eabb4f2c24d14613415e1abef5c868b068410dff701f7efcb301a0c1c152c37",
       "size": 10435106,
-      "notes": "v0.4.15：同步升级至 0.4.15 平台版本，兼容云端私有网络与实时工作台生态，持续优化跨端连接流畅度与弱网恢复体验",
-      "pub_date": "2026-12-10T10:20:41.110Z",
+      "notes": "v0.4.16：同步升级至 0.4.16 平台版本，兼容云端私有网络与实时工作台生态，持续优化跨端连接流畅度与弱网恢复体验",
+      "pub_date": "2026-12-10T12:25:37.769Z",
       "upgrade": "apk",
-      "version_code": 4015,
+      "version_code": 4016,
       "signer_sha256": "91913e69cbb4458e544e20393b23693a1431916e5d0923b610c822897100110b"
     },
     "ios": {
       "product": "mobile",
-      "version": "0.4.10",
+      "version": "0.4.16",
       "url": "https://testflight.apple.com/join/jJmnGWFp",
-      "notes": "v0.4.10：支持 iPhone / iPad 远程桌面控制、多屏切换、剪贴板同步与文件传输（通过 Apple TestFlight 安装；App Store 同步审核中）。",
-      "pub_date": "2026-12-09T15:53:30.000Z",
+      "notes": "v0.4.16：支持 iPhone / iPad 远程桌面控制、多屏切换、剪贴板同步与文件传输（通过 Apple TestFlight 安装；App Store 同步审核中）。",
+      "pub_date": "2026-12-10T12:25:38.036Z",
       "upgrade": "store_or_testflight"
     }
   }

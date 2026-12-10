@@ -1,5 +1,10 @@
 # 版本更新日志 / Release Changelog
 
+## [0.4.16] - 2026-12-10（Windows EV 双签名 / macOS Apple Silicon / Android ARM64 / iOS TestFlight & App Store 审核）
+- **实时工作台声音反馈引擎**: 新增零依赖 Web Audio 合成声音反馈引擎（支持「仅提醒 / 提醒与完成 / 全部动态」范围配置、`chime` / `bell` / `pulse` 3 套提示音风格、音量调节与即时试听），本机与远端 AI/IDE 任务状态变化及新消息实时提示。
+- **工作台项目分组折叠与系统标签净化**: AI 任务列表支持按项目目录分组、卡片与分组折叠/全部展开持久化、点击复制完整目录，并新增多类 AI 工具图标及更严格的内部系统标签过滤。
+- **全平台同步更新**: Windows EV 双签名（`0.4.16`）、macOS 公证版（`0.4.16`）、Android 16 KiB 对齐签名包（`0.4.16`, `versionCode=4016`）全镜像上线；iOS `0.4.16`（build `4016`）已同步提交 TestFlight 与 App Store 审核。
+
 ## [0.4.15] - 2026-12-10（Windows EV 双签名 / macOS Apple Silicon / Android ARM64 全镜像同步）
 - **Windows & Android `v0.4.15` 全镜像发布**: Windows 端同步升级至 `v0.4.15`（DigiCert EV 双签名），包含私有网络独立入口、设备虚拟 IP 直显、实时工作台多屏拓扑视图、分级临时连接安全密钥与 PC 修饰键防粘滞修复；Android 同步发布 `v0.4.15`（`versionCode 4015`，16 KiB 对齐签名 APK）。
 - **私有网络独立入口与一键组网**: 左侧导航栏与设备页新增「私有网络」独立入口，支持设备列表直接展示与复制虚拟内网 IP（`10.88.0.x`），并在私有网络页新增总览指标条与「一键组网当前在线设备」。
