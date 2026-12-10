@@ -1,39 +1,39 @@
 {
   "schema": 1,
-  "updated": "2026-12-10T09:42:14.941Z",
+  "updated": "2026-12-10T10:20:42.013Z",
   "note": "Per-platform latest; versions are independent.",
   "channels": {
     "windows-x86_64": {
       "product": "desktop",
-      "version": "0.4.11",
+      "version": "0.4.15",
       "min_version": "0.3.38",
-      "url": "https://s3.inping.com/ggremote/desktop/GGRemote_0.4.11_x64-setup.exe",
-      "signature": "8cUYYUFzq9QZcNIToFU7Bn0+5xUYZSYRQxR+KjetmMAuE5uJnFEEk7YFSL3SbRfYACYbHaLeHqgvkp9Y4RtQCQ==",
-      "sha256": "7dddd6d9c6d54f6d121d05afd026a6f30611b690652b4fdcba1eb9a07184d7a5",
-      "size": 314449968,
-      "notes": "v0.4.11：根治 macOS 硬件解码内存泄漏（VTDecoderXPCService 与 IOSurface），桌面常驻通道改由 Rust 托管彻底消除托盘挂起卡死，修复 Windows 退出异常并优化关键帧与弱网体验",
-      "pub_date": "2026-12-10T00:29:43.303Z",
+      "url": "https://s3.inping.com/ggremote/desktop/GGRemote_0.4.15_x64-setup.exe",
+      "signature": "N9NT7iQhOEfvUap3dKCvjre6zkyvl/D2u+vVstliAYKvta/iyuao1qoH6/uwkejnpdTibCzkvJO3dx826m49Ag==",
+      "sha256": "dd62edcf1e406ba594645272126e839c14456b17c7e9cf41fda26c6ea1954f4a",
+      "size": 314480824,
+      "notes": "v0.4.15：同步升级私有网络与快捷访问中心（10.88.0.0/24 虚拟组网、设备列表虚拟 IP 直显与一键复制）、分级临时连接安全密钥、实时工作台与多屏拓扑视图、PC 修饰键防粘滞修复及 MCP 私有网络能力",
+      "pub_date": "2026-12-10T10:20:42.013Z",
       "upgrade": "ota",
       "mirrors": [
         {
           "id": "s3",
           "label": "国内高速",
-          "url": "https://s3.inping.com/ggremote/desktop/GGRemote_0.4.11_x64-setup.exe"
+          "url": "https://s3.inping.com/ggremote/desktop/GGRemote_0.4.15_x64-setup.exe"
         },
         {
           "id": "official",
           "label": "官网源站",
-          "url": "https://yachihu.cn/releases/desktop/GGRemote_0.4.11_x64-setup.exe"
+          "url": "https://yachihu.cn/releases/desktop/GGRemote_0.4.15_x64-setup.exe"
         },
         {
           "id": "r2",
           "label": "全球 CDN",
-          "url": "https://downapp.zippdesk.com/ggremote/desktop/GGRemote_0.4.11_x64-setup.exe"
+          "url": "https://downapp.zippdesk.com/ggremote/desktop/GGRemote_0.4.15_x64-setup.exe"
         },
         {
           "id": "github",
           "label": "GitHub",
-          "url": "https://github.com/miounet11/ggremote-remote-desktop/releases/download/v0.4.11/GGRemote_0.4.11_x64-setup.exe"
+          "url": "https://github.com/miounet11/ggremote-remote-desktop/releases/download/v0.4.15/GGRemote_0.4.15_x64-setup.exe"
         }
       ]
     },
@@ -73,19 +73,19 @@
     },
     "android-arm64": {
       "product": "mobile",
-      "version": "0.4.10",
+      "version": "0.4.15",
       "min_version": "0.3.12",
-      "url": "https://s3.inping.com/ggremote/mobile/GGRemote-android-0.4.10.apk",
+      "url": "https://s3.inping.com/ggremote/mobile/GGRemote-android-0.4.15.apk",
       "mirrors": [
         {
           "id": "s3",
           "label": "国内高速",
-          "url": "https://s3.inping.com/ggremote/mobile/GGRemote-android-0.4.10.apk"
+          "url": "https://s3.inping.com/ggremote/mobile/GGRemote-android-0.4.15.apk"
         },
         {
           "id": "r2",
           "label": "全球 CDN",
-          "url": "https://downapp.zippdesk.com/ggremote/mobile/GGRemote-android-0.4.10.apk"
+          "url": "https://downapp.zippdesk.com/ggremote/mobile/GGRemote-android-0.4.15.apk"
         },
         {
           "id": "official",
@@ -95,15 +95,15 @@
         {
           "id": "github",
           "label": "GitHub",
-          "url": "https://github.com/miounet11/ggremote-remote-desktop/releases/download/v0.4.10/GGRemote-android.apk"
+          "url": "https://github.com/miounet11/ggremote-remote-desktop/releases/download/v0.4.15/GGRemote-android.apk"
         }
       ],
-      "sha256": "7ec22f08be2dcccde8be3ba0cf4603adb33e9b8bc9dde0e2438afbdf3bb425a1",
+      "sha256": "966f5b0a695abe28c506c2378db71ad8cb0f8e7c41a6430f9fc4c1af125b025b",
       "size": 10435106,
-      "notes": "v0.4.10：同步升级远控画面流畅度与操控响应速度，优化弱网自动恢复与多机型兼容稳定性。",
-      "pub_date": "2026-12-09T15:42:00.000Z",
+      "notes": "v0.4.15：同步升级至 0.4.15 平台版本，兼容云端私有网络与实时工作台生态，持续优化跨端连接流畅度与弱网恢复体验",
+      "pub_date": "2026-12-10T10:20:41.110Z",
       "upgrade": "apk",
-      "version_code": 4010,
+      "version_code": 4015,
       "signer_sha256": "91913e69cbb4458e544e20393b23693a1431916e5d0923b610c822897100110b"
     },
     "ios": {
