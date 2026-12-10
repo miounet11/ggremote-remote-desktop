@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-10T05:01:07.876Z",
+  "updated": "2026-12-10T05:51:04.865Z",
   "note": "Per-platform latest; versions are independent.",
   "channels": {
     "windows-x86_64": {
@@ -39,35 +39,35 @@
     },
     "darwin-aarch64": {
       "product": "desktop",
-      "version": "0.4.12",
+      "version": "0.4.13",
       "min_version": "0.3.38",
-      "url": "https://s3.inping.com/ggremote/desktop/GGRemote_0.4.12_aarch64.dmg",
-      "signature": "MRoxt3SqXDG9USNnL48sPNX7O9ENb3TuL86vJwFziblq6EypgUO0Xb5ueGCKuHHpNqGPs5wf6eb3HgBMg/s4CA==",
-      "sha256": "e953d3a1d25dafd50434a43f3953972a76c6017f4df51c9b5d22ba35c44b4d89",
-      "size": 22497587,
-      "notes": "v0.4.12：新增实时工作台与多屏拓扑视图（支持免视频流查看多屏布局、活跃 IDE 与 AI CLI 任务进度及提醒），全面提速静止画面清晰度补锐（滚动与切窗后文字更快回锐）",
-      "pub_date": "2026-12-10T05:01:07.876Z",
+      "url": "https://s3.inping.com/ggremote/desktop/GGRemote_0.4.13_aarch64.dmg",
+      "signature": "cD34VvUFBr/8Wx6vOaqkm8d28WMILoRwyvJ3R2ky1PrHBIp4mbmzKyfpbnAoTzA9IRRQ4RAIBfb6bWjfJyzvAg==",
+      "sha256": "330bdd71ce7059460b1536da77094410d5e014acd061e03d6656642be4669e31",
+      "size": 22499114,
+      "notes": "v0.4.13：修复 PC 端切换输入法或触发系统快捷键后的修饰键粘滞问题，彻底避免普通打字误变组合键；优化快捷键面板自定义组合录制与防误触保护",
+      "pub_date": "2026-12-10T05:51:04.865Z",
       "upgrade": "ota",
       "mirrors": [
         {
           "id": "s3",
           "label": "国内高速",
-          "url": "https://s3.inping.com/ggremote/desktop/GGRemote_0.4.12_aarch64.dmg"
+          "url": "https://s3.inping.com/ggremote/desktop/GGRemote_0.4.13_aarch64.dmg"
         },
         {
           "id": "official",
           "label": "官网源站",
-          "url": "https://yachihu.cn/releases/desktop/GGRemote_0.4.12_aarch64.dmg"
+          "url": "https://yachihu.cn/releases/desktop/GGRemote_0.4.13_aarch64.dmg"
         },
         {
           "id": "r2",
           "label": "全球 CDN",
-          "url": "https://downapp.zippdesk.com/ggremote/desktop/GGRemote_0.4.12_aarch64.dmg"
+          "url": "https://downapp.zippdesk.com/ggremote/desktop/GGRemote_0.4.13_aarch64.dmg"
         },
         {
           "id": "github",
           "label": "GitHub",
-          "url": "https://github.com/miounet11/ggremote-remote-desktop/releases/download/v0.4.12/GGRemote_0.4.12_aarch64.dmg"
+          "url": "https://github.com/miounet11/ggremote-remote-desktop/releases/download/v0.4.13/GGRemote_0.4.13_aarch64.dmg"
         }
       ]
     },
