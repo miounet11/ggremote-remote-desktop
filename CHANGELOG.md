@@ -1,5 +1,9 @@
 # 版本更新日志 / Release Changelog
 
+## [0.4.12] - 2026-12-10（macOS Apple Silicon；Windows 保持 v0.4.11 EV 签名版）
+- **实时工作台与多屏拓扑视图**: 新增实时工作台快照上报与拉取能力，支持免视频流查看同账号远端设备的多屏/虚拟屏布局、活跃 IDE 与 AI CLI 任务进度，并在通知中心同步任务状态提醒。
+- **静止画面清晰度补锐提速**: 缩短运动停止后的清晰度补锐等待时间与冷却周期，支持零丢包中继场景下更快完成文字回锐，提升滚动与切窗后的阅读清晰度。
+
 ## [0.4.11] - 2026-12-10
 - **macOS 硬件解码内存泄漏双源根治**: 禁止 macOS Tauri 桌面端在 WKWebView 内启用 WebCodecs `VideoDecoder`（彻底消除 `GG远程 Web Content` 派生 `VTDecoderXPCService` 导致的 `IOSurface` 泄漏）；修复 `MacosDisplayLayer` 双重 `objc_retain`、补充 `@autoreleasepool` 守卫并完善 `gg-rtc` `RtcPeer::close()` 任务终止与有界帧队列，根治 3.56 GB OOM 问题。
 - **控制面单连接倒置与卡死根治**: 桌面端唯一 `/ws/presence` 长连接改由 Rust `service_agent` 永久托管并桥接至前端，消除 macOS 托盘/App Nap 挂起 WebView 导致的假离线与「正在连接…」永久卡死；对齐轮询与邀请新鲜度窗口（25s / 75s / 150s），手动重连优先走单 RTT `quick-connect`。

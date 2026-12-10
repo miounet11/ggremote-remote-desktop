@@ -1,75 +1,75 @@
 {
   "schema": 1,
-  "updated": "2026-12-09T14:36:33.879Z",
+  "updated": "2026-12-10T05:01:07.876Z",
   "note": "Per-platform latest; versions are independent.",
   "channels": {
     "windows-x86_64": {
       "product": "desktop",
-      "version": "0.4.10",
+      "version": "0.4.11",
       "min_version": "0.3.38",
-      "url": "https://s3.inping.com/ggremote/desktop/GGRemote_0.4.10_x64-setup.exe",
+      "url": "https://s3.inping.com/ggremote/desktop/GGRemote_0.4.11_x64-setup.exe",
+      "signature": "8cUYYUFzq9QZcNIToFU7Bn0+5xUYZSYRQxR+KjetmMAuE5uJnFEEk7YFSL3SbRfYACYbHaLeHqgvkp9Y4RtQCQ==",
+      "sha256": "7dddd6d9c6d54f6d121d05afd026a6f30611b690652b4fdcba1eb9a07184d7a5",
+      "size": 314449968,
+      "notes": "v0.4.11：根治 macOS 硬件解码内存泄漏（VTDecoderXPCService 与 IOSurface），桌面常驻通道改由 Rust 托管彻底消除托盘挂起卡死，修复 Windows 退出异常并优化关键帧与弱网体验",
+      "pub_date": "2026-12-10T00:29:43.303Z",
+      "upgrade": "ota",
       "mirrors": [
         {
           "id": "s3",
           "label": "国内高速",
-          "url": "https://s3.inping.com/ggremote/desktop/GGRemote_0.4.10_x64-setup.exe"
+          "url": "https://s3.inping.com/ggremote/desktop/GGRemote_0.4.11_x64-setup.exe"
         },
         {
           "id": "official",
           "label": "官网源站",
-          "url": "https://yachihu.cn/releases/desktop/GGRemote_0.4.10_x64-setup.exe"
+          "url": "https://yachihu.cn/releases/desktop/GGRemote_0.4.11_x64-setup.exe"
         },
         {
           "id": "r2",
           "label": "全球 CDN",
-          "url": "https://downapp.zippdesk.com/ggremote/desktop/GGRemote_0.4.10_x64-setup.exe"
+          "url": "https://downapp.zippdesk.com/ggremote/desktop/GGRemote_0.4.11_x64-setup.exe"
         },
         {
           "id": "github",
           "label": "GitHub",
-          "url": "https://github.com/miounet11/ggremote-remote-desktop/releases/download/v0.4.10/GGRemote_0.4.10_x64-setup.exe"
+          "url": "https://github.com/miounet11/ggremote-remote-desktop/releases/download/v0.4.11/GGRemote_0.4.11_x64-setup.exe"
         }
-      ],
-      "signature": "FKIvngZwZAaFiwzP/WVR4WHIej50is1ZHzWQd8f4agKrFOOlq+ZhLYkGgfasK3dHzgHmsyIAnC7SeK2fbjVIAQ==",
-      "sha256": "34808323f4aa91679b9fa03b6c2f2c5ff051e69014f657fe35a421911721d42d",
-      "size": 314438328,
-      "notes": "v0.4.10：桌面远控流畅度与低延迟操控体验升级（新增 Windows 原生 D3D11/DXGI 渲染层与二进制低延迟输入通道，并优化多镜像下载与更新回退）",
-      "pub_date": "2026-12-09T14:36:33.879Z",
-      "upgrade": "ota"
+      ]
     },
     "darwin-aarch64": {
       "product": "desktop",
-      "version": "0.4.10",
+      "version": "0.4.12",
       "min_version": "0.3.38",
-      "url": "https://s3.inping.com/ggremote/desktop/GGRemote_0.4.10_aarch64.dmg",
+      "url": "https://s3.inping.com/ggremote/desktop/GGRemote_0.4.12_aarch64.dmg",
+      "signature": "MRoxt3SqXDG9USNnL48sPNX7O9ENb3TuL86vJwFziblq6EypgUO0Xb5ueGCKuHHpNqGPs5wf6eb3HgBMg/s4CA==",
+      "sha256": "e953d3a1d25dafd50434a43f3953972a76c6017f4df51c9b5d22ba35c44b4d89",
+      "size": 22497587,
+      "notes": "v0.4.12：新增实时工作台与多屏拓扑视图（支持免视频流查看多屏布局、活跃 IDE 与 AI CLI 任务进度及提醒），全面提速静止画面清晰度补锐（滚动与切窗后文字更快回锐）",
+      "pub_date": "2026-12-10T05:01:07.876Z",
+      "upgrade": "ota",
       "mirrors": [
         {
           "id": "s3",
           "label": "国内高速",
-          "url": "https://s3.inping.com/ggremote/desktop/GGRemote_0.4.10_aarch64.dmg"
+          "url": "https://s3.inping.com/ggremote/desktop/GGRemote_0.4.12_aarch64.dmg"
         },
         {
           "id": "official",
           "label": "官网源站",
-          "url": "https://yachihu.cn/releases/desktop/GGRemote_0.4.10_aarch64.dmg"
+          "url": "https://yachihu.cn/releases/desktop/GGRemote_0.4.12_aarch64.dmg"
         },
         {
           "id": "r2",
           "label": "全球 CDN",
-          "url": "https://downapp.zippdesk.com/ggremote/desktop/GGRemote_0.4.10_aarch64.dmg"
+          "url": "https://downapp.zippdesk.com/ggremote/desktop/GGRemote_0.4.12_aarch64.dmg"
         },
         {
           "id": "github",
           "label": "GitHub",
-          "url": "https://github.com/miounet11/ggremote-remote-desktop/releases/download/v0.4.10/GGRemote_0.4.10_aarch64.dmg"
+          "url": "https://github.com/miounet11/ggremote-remote-desktop/releases/download/v0.4.12/GGRemote_0.4.12_aarch64.dmg"
         }
-      ],
-      "signature": "sLY3vvOKr/0aXV/CcD8qxNpc7u/Gmk3vDTNqww6WsLwf8959mg/exvQ3tfxwkWJNWjK3QG0Kg0cFhx9x7EgdBQ==",
-      "sha256": "0d45f0b10e7b2877cf7b02be5914dd2fda132f3e7ae8b77177feb53dd920cda8",
-      "size": 22457285,
-      "notes": "v0.4.10：桌面远控流畅度与低延迟操控体验升级（新增 Windows 原生 D3D11/DXGI 渲染层与二进制低延迟输入通道，并优化多镜像下载与更新回退）",
-      "pub_date": "2026-12-09T14:36:33.879Z",
-      "upgrade": "ota"
+      ]
     },
     "android-arm64": {
       "product": "mobile",
@@ -100,7 +100,7 @@
       ],
       "sha256": "7ec22f08be2dcccde8be3ba0cf4603adb33e9b8bc9dde0e2438afbdf3bb425a1",
       "size": 10435106,
-      "notes": "v0.4.10：同步 0.4.10 远控流畅度与低延迟协议升级，优化弱网连接恢复与多端兼容稳定性。",
+      "notes": "v0.4.10：同步升级远控画面流畅度与操控响应速度，优化弱网自动恢复与多机型兼容稳定性。",
       "pub_date": "2026-12-09T15:42:00.000Z",
       "upgrade": "apk",
       "version_code": 4010,

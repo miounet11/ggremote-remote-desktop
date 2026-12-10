@@ -6,7 +6,7 @@
 
 **Direct P2P First · End-to-End Encrypted · Windows / macOS / Android · Zero Ads**
 
-[![Desktop](https://img.shields.io/badge/Desktop-v0.4.11-2563eb?style=flat-square)](https://github.com/miounet11/ggremote-remote-desktop/releases/latest)
+[![Desktop](https://img.shields.io/badge/Desktop-v0.4.12-2563eb?style=flat-square)](https://github.com/miounet11/ggremote-remote-desktop/releases/latest)
 [![Android](https://img.shields.io/badge/Android-v0.4.10-16a34a?style=flat-square)](https://github.com/miounet11/ggremote-remote-desktop/releases/latest)
 [![iOS](https://img.shields.io/badge/iOS-v0.4.10_TestFlight-0284c7?style=flat-square)](https://testflight.apple.com/join/jJmnGWFp)
 [![Platforms](https://img.shields.io/badge/Platforms-Windows%20%7C%20macOS%20%7C%20Android%20%7C%20iOS-0f172a?style=flat-square)](#official-downloads)
@@ -36,7 +36,7 @@ Four official mirrors are available — all serving identical, code-signed packa
 | Platform | Latest | Requirements | Size | Download Links | Verification |
 | :--- | :---: | :--- | :---: | :--- | :--- |
 | **Windows (x64)** | `v0.4.11` | Windows 10 / 11 (64-bit, self-contained runtime) | `299.9 MB` (`314,449,968` B) | [China Direct](https://s3.inping.com/ggremote/desktop/GGRemote_0.4.11_x64-setup.exe) · [Global CDN](https://downapp.zippdesk.com/ggremote/desktop/GGRemote_0.4.11_x64-setup.exe) · [Official](https://yachihu.cn/releases/desktop/GGRemote_0.4.11_x64-setup.exe) · [GitHub](https://github.com/miounet11/ggremote-remote-desktop/releases/download/v0.4.11/GGRemote_0.4.11_x64-setup.exe) | EV Dual-Signed (DigiCert Timestamp) · [SHA-256](CHECKSUMS.txt) |
-| **macOS (Apple Silicon)** | `v0.4.11` | macOS 13.0 Ventura or later (M1–M4) | `21.4 MB` (`22,473,369` B) | [China Direct](https://s3.inping.com/ggremote/desktop/GGRemote_0.4.11_aarch64.dmg) · [Global CDN](https://downapp.zippdesk.com/ggremote/desktop/GGRemote_0.4.11_aarch64.dmg) · [Official](https://yachihu.cn/releases/desktop/GGRemote_0.4.11_aarch64.dmg) · [GitHub](https://github.com/miounet11/ggremote-remote-desktop/releases/download/v0.4.11/GGRemote_0.4.11_aarch64.dmg) | Apple Developer ID + Notarized & Stapled · [SHA-256](CHECKSUMS.txt) |
+| **macOS (Apple Silicon)** | `v0.4.12` | macOS 13.0 Ventura or later (M1–M4) | `21.5 MB` (`22,497,587` B) | [China Direct](https://s3.inping.com/ggremote/desktop/GGRemote_0.4.12_aarch64.dmg) · [Global CDN](https://downapp.zippdesk.com/ggremote/desktop/GGRemote_0.4.12_aarch64.dmg) · [Official](https://yachihu.cn/releases/desktop/GGRemote_0.4.12_aarch64.dmg) · [GitHub](https://github.com/miounet11/ggremote-remote-desktop/releases/download/v0.4.12/GGRemote_0.4.12_aarch64.dmg) | Apple Developer ID + Notarized & Stapled · [SHA-256](CHECKSUMS.txt) |
 | **Android (ARM64)** | `v0.4.10` | Android 8.0+ (Chrome 79+ WebView compatible) | `10.0 MB` (`10,435,106` B) | [China Direct](https://s3.inping.com/ggremote/mobile/GGRemote-android-0.4.10.apk) · [Global CDN](https://downapp.zippdesk.com/ggremote/mobile/GGRemote-android-0.4.10.apk) · [Official](https://yachihu.cn/releases/GGRemote-android.apk) · [GitHub](https://github.com/miounet11/ggremote-remote-desktop/releases/download/v0.4.10/GGRemote-android.apk) | APK v2 + v3 Signed · 16 KiB Aligned · [SHA-256](CHECKSUMS.txt) |
 | **iOS / iPadOS** | `v0.4.10` | iOS / iPadOS 13.0+ | In Apple Review | [TestFlight Beta](https://testflight.apple.com/join/jJmnGWFp) · [App Store](https://apps.apple.com/app/id6798157639) | Apple Official Distribution · [Guide](https://yachihu.cn/releases/ios-guide.html) |
 
