@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-10T05:51:04.865Z",
+  "updated": "2026-12-10T08:09:12.203Z",
   "note": "Per-platform latest; versions are independent.",
   "channels": {
     "windows-x86_64": {
@@ -39,35 +39,35 @@
     },
     "darwin-aarch64": {
       "product": "desktop",
-      "version": "0.4.13",
+      "version": "0.4.14",
       "min_version": "0.3.38",
-      "url": "https://s3.inping.com/ggremote/desktop/GGRemote_0.4.13_aarch64.dmg",
-      "signature": "cD34VvUFBr/8Wx6vOaqkm8d28WMILoRwyvJ3R2ky1PrHBIp4mbmzKyfpbnAoTzA9IRRQ4RAIBfb6bWjfJyzvAg==",
-      "sha256": "330bdd71ce7059460b1536da77094410d5e014acd061e03d6656642be4669e31",
-      "size": 22499114,
-      "notes": "v0.4.13：修复 PC 端切换输入法或触发系统快捷键后的修饰键粘滞问题，彻底避免普通打字误变组合键；优化快捷键面板自定义组合录制与防误触保护",
-      "pub_date": "2026-12-10T05:51:04.865Z",
+      "url": "https://s3.inping.com/ggremote/desktop/GGRemote_0.4.14_aarch64.dmg",
+      "signature": "sbIm+41x9LcYQueSmGib2Xqs7PLn/AeEYa9O7YAkGthYDhScFf/Ne4E6BHyZPUJGp17PxOzrJ8vpG1GPzzAEDA==",
+      "sha256": "bf702396af630a900f13842a782355d380d3eb0e8af8b16354dcd554ee9d1dc0",
+      "size": 22520863,
+      "notes": "v0.4.14：新增「私有网络与快捷访问」中心，支持跨端设备虚拟组网（10.88.0.0/24）与分级临时连接安全密钥（默认 2 小时、支持权限分级与一键吊销）；MCP 新增私有网络查询与类 SSH 远程执行能力",
+      "pub_date": "2026-12-10T08:09:12.203Z",
       "upgrade": "ota",
       "mirrors": [
         {
           "id": "s3",
           "label": "国内高速",
-          "url": "https://s3.inping.com/ggremote/desktop/GGRemote_0.4.13_aarch64.dmg"
+          "url": "https://s3.inping.com/ggremote/desktop/GGRemote_0.4.14_aarch64.dmg"
         },
         {
           "id": "official",
           "label": "官网源站",
-          "url": "https://yachihu.cn/releases/desktop/GGRemote_0.4.13_aarch64.dmg"
+          "url": "https://yachihu.cn/releases/desktop/GGRemote_0.4.14_aarch64.dmg"
         },
         {
           "id": "r2",
           "label": "全球 CDN",
-          "url": "https://downapp.zippdesk.com/ggremote/desktop/GGRemote_0.4.13_aarch64.dmg"
+          "url": "https://downapp.zippdesk.com/ggremote/desktop/GGRemote_0.4.14_aarch64.dmg"
         },
         {
           "id": "github",
           "label": "GitHub",
-          "url": "https://github.com/miounet11/ggremote-remote-desktop/releases/download/v0.4.13/GGRemote_0.4.13_aarch64.dmg"
+          "url": "https://github.com/miounet11/ggremote-remote-desktop/releases/download/v0.4.14/GGRemote_0.4.14_aarch64.dmg"
         }
       ]
     },
