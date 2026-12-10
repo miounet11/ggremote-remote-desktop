@@ -5,8 +5,8 @@
 #   Inner GGRemote.exe SHA-256: 4b74cec0611ce8cedb2d6715691658c26cf0e9fd62ef98baec16a8edc67d95a0
 7dddd6d9c6d54f6d121d05afd026a6f30611b690652b4fdcba1eb9a07184d7a5  GGRemote_0.4.11_x64-setup.exe
 #
-# macOS Apple Silicon DMG v0.4.14 (Apple Developer ID Team 2B7JZ4N26U, Notarized & Stapled)
-bf702396af630a900f13842a782355d380d3eb0e8af8b16354dcd554ee9d1dc0  GGRemote_0.4.14_aarch64.dmg
+# macOS Apple Silicon DMG v0.4.15 (Apple Developer ID Team 2B7JZ4N26U, Notarized & Stapled)
+4c5ae3cde37bb1b78eee756334107be09543ad60e20903e0b5585156ebe14c45  GGRemote_0.4.15_aarch64.dmg
 #
 # Android ARM64 APK v0.4.10 (versionCode 4010, 16 KiB aligned, APK Signature v2+v3)
 #   APK Signing Certificate SHA-256: 91913e69cbb4458e544e20393b23693a1431916e5d0923b610c822897100110b
