@@ -1,5 +1,10 @@
 # 版本更新日志 / Release Changelog
 
+## [0.4.11] - 2026-12-10
+- **macOS 硬件解码内存泄漏双源根治**: 禁止 macOS Tauri 桌面端在 WKWebView 内启用 WebCodecs `VideoDecoder`（彻底消除 `GG远程 Web Content` 派生 `VTDecoderXPCService` 导致的 `IOSurface` 泄漏）；修复 `MacosDisplayLayer` 双重 `objc_retain`、补充 `@autoreleasepool` 守卫并完善 `gg-rtc` `RtcPeer::close()` 任务终止与有界帧队列，根治 3.56 GB OOM 问题。
+- **控制面单连接倒置与卡死根治**: 桌面端唯一 `/ws/presence` 长连接改由 Rust `service_agent` 永久托管并桥接至前端，消除 macOS 托盘/App Nap 挂起 WebView 导致的假离线与「正在连接…」永久卡死；对齐轮询与邀请新鲜度窗口（25s / 75s / 150s），手动重连优先走单 RTT `quick-connect`。
+- **稳定性、画质与遥测清噪**: 修复 Windows `tao` 托盘退出阶段销毁竞态；降低直连高码率场景的过量 IDR 触发；对 404 设备缩略图做 5 分钟退避并在离线态静默远端 `network_error` 上报。
+
 ## [0.4.10] - 2026-12-09（Windows / macOS / Android / iOS）
 - **Android `v0.4.10` (`versionCode=4010`) 全镜像上线**：同步 0.4.10 远控流畅度与低延迟协议升级，优化弱网连接恢复与多端兼容稳定性（v2+v3 签名、16 KiB 对齐、R8 加固）。
 - **iOS `v0.4.10` (`CFBundleVersion=4010`) 提交审核与 TestFlight 公测**：完成 App Store 合规调整（移除未使用的 `voip` 后台模式与 WOL 组播权限依赖、校验审核演示账号），同步提交 App Store 审核与 TestFlight 外部公测（`https://testflight.apple.com/join/jJmnGWFp`）。
