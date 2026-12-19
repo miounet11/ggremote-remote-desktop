@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "version": "0.4.35",
+  "version": "0.4.36",
   "notes": "各平台独立发版：客户端只检查本机 platform（darwin/windows/linux），与手机/其它桌面架构版本号无关。",
-  "pub_date": "2026-12-19T13:52:05.203Z",
+  "pub_date": "2026-12-19T15:48:36.121Z",
   "platforms": {
     "windows-x86_64": {
       "version": "0.4.32",
@@ -15,14 +15,14 @@
       "pub_date": "2026-12-18T10:47:01.558Z"
     },
     "darwin-aarch64": {
-      "version": "0.4.35",
+      "version": "0.4.36",
       "min_version": "0.4.20",
-      "url": "https://s3.inping.com/ggremote/desktop/GGRemote_0.4.35_aarch64.dmg",
-      "signature": "19GpZxeFkcn5A8opRjvRD39XeJJnK7E1l8WJ0R51jxW93Ieub0QZh+SKUXfnLqtxk1g5yOTOOsyi96r4WHxtDg==",
-      "sha256": "600c8f68daf7d458c75241ff31bad1ae4e89d8768eade74f72206fd9f291c0fb",
-      "size": 23906287,
-      "notes": "v0.4.35: 修复远控画面清晰度与延迟卡顿退化；重构群控视墙与悬浮小窗交互；精简加固远程终端工作区；手机端直触操控无鼠标原生重构",
-      "pub_date": "2026-12-19T13:52:05.203Z"
+      "url": "https://s3.inping.com/ggremote/desktop/GGRemote_0.4.36_aarch64.dmg",
+      "signature": "YZi+DFMVx+Dkrv07vkZx8NBe2/zA/ey0KBrDDFK/ni/0gWiwaS3wu9BP65dkertJzqVPNsidVP51mzuO+/FeDQ==",
+      "sha256": "a6640a53b2945f45c280a274ad1b6b081e6a37107e16cbc6c6d08aa918ace771",
+      "size": 23904178,
+      "notes": "v0.4.36: 锁定用户设定分辨率不变量，彻底根治画面越用越糊；升级成熟编码码率、帧率与编解码器自适应方案",
+      "pub_date": "2026-12-19T15:48:36.121Z"
     }
   }
 }

@@ -2,19 +2,19 @@
   "schema": 2,
   "platform": "ios",
   "product": "mobile",
-  "version": "0.4.35",
+  "version": "0.4.36",
   "min_version": "0.4.20",
-  "notes": "v0.4.35: 修复远控画面清晰度与延迟卡顿退化；重构群控视墙与悬浮小窗交互；精简加固远程终端工作区；手机端直触操控无鼠标原生重构（通过 Apple TestFlight 安装；App Store 同步审核中）",
-  "pub_date": "2026-12-19T13:52:05.590Z",
+  "notes": "v0.4.36: 锁定用户设定分辨率不变量，彻底根治画面越用越糊；升级成熟编码码率、帧率与编解码器自适应方案（通过 Apple TestFlight 安装；App Store 同步审核中）",
+  "pub_date": "2026-12-19T15:48:36.521Z",
   "upgrade": "store_or_testflight",
   "url": "https://testflight.apple.com/join/jJmnGWFp",
   "platforms": {
     "ios": {
-      "version": "0.4.35",
+      "version": "0.4.36",
       "min_version": "0.4.20",
       "url": "https://testflight.apple.com/join/jJmnGWFp",
-      "notes": "v0.4.35: 修复远控画面清晰度与延迟卡顿退化；重构群控视墙与悬浮小窗交互；精简加固远程终端工作区；手机端直触操控无鼠标原生重构（通过 Apple TestFlight 安装；App Store 同步审核中）",
-      "pub_date": "2026-12-19T13:52:05.590Z"
+      "notes": "v0.4.36: 锁定用户设定分辨率不变量，彻底根治画面越用越糊；升级成熟编码码率、帧率与编解码器自适应方案（通过 Apple TestFlight 安装；App Store 同步审核中）",
+      "pub_date": "2026-12-19T15:48:36.521Z"
     }
   }
 }
