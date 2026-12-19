@@ -1,0 +1,28 @@
+{
+  "schema": 2,
+  "version": "0.4.35",
+  "notes": "各平台独立发版：客户端只检查本机 platform（darwin/windows/linux），与手机/其它桌面架构版本号无关。",
+  "pub_date": "2026-12-19T13:52:05.203Z",
+  "platforms": {
+    "windows-x86_64": {
+      "version": "0.4.32",
+      "min_version": "0.4.20",
+      "url": "https://s3.inping.com/ggremote/desktop/GGRemote_0.4.32_x64-setup.exe",
+      "signature": "iWyNRFbx32yStyAZUMCdKRzzgoQsRQbeuFolsSuv+OVaXwy+twAu+xBKAVK2wH8qBzo4A5ypiApDDuyK9TtWDQ==",
+      "sha256": "20656c41f2c00dbcf93a4891db47d68d363b9c58497591469f435beb0901a722",
+      "size": 315346184,
+      "notes": "v0.4.32: 新增独立 Web 网页端（零安装浏览器远控/终端/编码/聊天）；增强无头 Linux 客户端一键安装、状态诊断与端到端加密终端；全面加固桌面端、手机端终端/编码/工作区稳定性与超低延迟体验",
+      "pub_date": "2026-12-18T10:47:01.558Z"
+    },
+    "darwin-aarch64": {
+      "version": "0.4.35",
+      "min_version": "0.4.20",
+      "url": "https://s3.inping.com/ggremote/desktop/GGRemote_0.4.35_aarch64.dmg",
+      "signature": "19GpZxeFkcn5A8opRjvRD39XeJJnK7E1l8WJ0R51jxW93Ieub0QZh+SKUXfnLqtxk1g5yOTOOsyi96r4WHxtDg==",
+      "sha256": "600c8f68daf7d458c75241ff31bad1ae4e89d8768eade74f72206fd9f291c0fb",
+      "size": 23906287,
+      "notes": "v0.4.35: 修复远控画面清晰度与延迟卡顿退化；重构群控视墙与悬浮小窗交互；精简加固远程终端工作区；手机端直触操控无鼠标原生重构",
+      "pub_date": "2026-12-19T13:52:05.203Z"
+    }
+  }
+}

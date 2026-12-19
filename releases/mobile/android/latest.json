@@ -1,0 +1,24 @@
+{
+  "schema": 2,
+  "platform": "android-arm64",
+  "product": "mobile",
+  "version": "0.4.35",
+  "min_version": "0.4.20",
+  "notes": "v0.4.35: 修复远控画面清晰度与延迟卡顿退化；重构群控视墙与悬浮小窗交互；精简加固远程终端工作区；手机端直触操控无鼠标原生重构",
+  "pub_date": "2026-12-19T13:52:05.312Z",
+  "upgrade": "apk",
+  "url": "https://s3.inping.com/ggremote/mobile/GGRemote-android-0.4.35.apk",
+  "version_code": 4035,
+  "signer_sha256": "91913e69cbb4458e544e20393b23693a1431916e5d0923b610c822897100110b",
+  "platforms": {
+    "android-arm64": {
+      "version": "0.4.35",
+      "min_version": "0.4.20",
+      "url": "https://s3.inping.com/ggremote/mobile/GGRemote-android-0.4.35.apk",
+      "notes": "v0.4.35: 修复远控画面清晰度与延迟卡顿退化；重构群控视墙与悬浮小窗交互；精简加固远程终端工作区；手机端直触操控无鼠标原生重构",
+      "pub_date": "2026-12-19T13:52:05.312Z",
+      "version_code": 4035,
+      "signer_sha256": "91913e69cbb4458e544e20393b23693a1431916e5d0923b610c822897100110b"
+    }
+  }
+}

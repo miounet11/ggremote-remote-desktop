@@ -1,117 +1,103 @@
 {
   "schema": 1,
-  "updated": "2026-12-10T12:25:39.163Z",
-  "note": "Per-platform latest; versions are independent.",
+  "updated": "2026-12-19T13:52:05.590Z",
+  "note": "Per-platform latest; desktop / android / ios versions are independent.",
   "channels": {
-    "windows-x86_64": {
+    "darwin-aarch64": {
       "product": "desktop",
-      "version": "0.4.16",
-      "min_version": "0.3.38",
-      "url": "https://s3.inping.com/ggremote/desktop/GGRemote_0.4.16_x64-setup.exe",
-      "signature": "9VopfD8FnI8sbJ3RRJsQwWtuMYDlIUxLxdanjqA0ARfFo2lbdhnnP5KCqXlA7n/C6GfVHUz+X/9s3KiLfX9ABw==",
-      "sha256": "5ace39ae60d067f6403207fb33c70e0fd0d00600af625b988229a18a7652a896",
-      "size": 314502728,
-      "notes": "v0.4.16：实时工作台新增声音反馈引擎（3 套提示音、事件范围与音量试听），AI 任务列表支持按项目目录分组折叠与一键复制路径，进一步优化系统标签净化",
-      "pub_date": "2026-12-10T12:25:39.163Z",
+      "version": "0.4.35",
+      "min_version": "0.4.20",
+      "url": "https://s3.inping.com/ggremote/desktop/GGRemote_0.4.35_aarch64.dmg",
+      "signature": "19GpZxeFkcn5A8opRjvRD39XeJJnK7E1l8WJ0R51jxW93Ieub0QZh+SKUXfnLqtxk1g5yOTOOsyi96r4WHxtDg==",
+      "sha256": "600c8f68daf7d458c75241ff31bad1ae4e89d8768eade74f72206fd9f291c0fb",
+      "size": 23906287,
+      "notes": "v0.4.35: 修复远控画面清晰度与延迟卡顿退化；重构群控视墙与悬浮小窗交互；精简加固远程终端工作区；手机端直触操控无鼠标原生重构",
+      "pub_date": "2026-12-19T13:52:05.203Z",
       "upgrade": "ota",
       "mirrors": [
         {
-          "id": "s3",
-          "label": "国内高速",
-          "url": "https://s3.inping.com/ggremote/desktop/GGRemote_0.4.16_x64-setup.exe"
-        },
-        {
-          "id": "official",
+          "id": "origin",
           "label": "官网源站",
-          "url": "https://yachihu.cn/releases/desktop/GGRemote_0.4.16_x64-setup.exe"
+          "url": "https://yachihu.cn/releases/desktop/GGRemote_0.4.35_aarch64.dmg"
         },
         {
           "id": "r2",
           "label": "全球 CDN",
-          "url": "https://downapp.zippdesk.com/ggremote/desktop/GGRemote_0.4.16_x64-setup.exe"
+          "url": "https://downapp.zippdesk.com/ggremote/desktop/GGRemote_0.4.35_aarch64.dmg"
         },
         {
           "id": "github",
           "label": "GitHub",
-          "url": "https://github.com/miounet11/ggremote-remote-desktop/releases/download/v0.4.16/GGRemote_0.4.16_x64-setup.exe"
+          "url": "https://github.com/miounet11/ggremote-remote-desktop/releases/download/v0.4.35/GGRemote_0.4.35_aarch64.dmg"
         }
       ]
     },
-    "darwin-aarch64": {
+    "windows-x86_64": {
       "product": "desktop",
-      "version": "0.4.16",
-      "min_version": "0.3.38",
-      "url": "https://s3.inping.com/ggremote/desktop/GGRemote_0.4.16_aarch64.dmg",
-      "signature": "Mzvh935LnMwGPw3o6T7Pi59529db3ha80jmIPsx61AWCFR0Qg15M+Ti3Bq9xkGzQb+eoouV55XE/Htbz1zvKDw==",
-      "sha256": "7d0f4f59b3adabf685ab6815705bdf1031b1c5c344f348e301497f4f5a54b801",
-      "size": 22527241,
-      "notes": "v0.4.16：实时工作台新增声音反馈引擎（3 套提示音、事件范围与音量试听），AI 任务列表支持按项目目录分组折叠与一键复制路径，进一步优化系统标签净化",
-      "pub_date": "2026-12-10T12:25:37.683Z",
+      "version": "0.4.32",
+      "min_version": "0.4.20",
+      "url": "https://s3.inping.com/ggremote/desktop/GGRemote_0.4.32_x64-setup.exe",
+      "signature": "iWyNRFbx32yStyAZUMCdKRzzgoQsRQbeuFolsSuv+OVaXwy+twAu+xBKAVK2wH8qBzo4A5ypiApDDuyK9TtWDQ==",
+      "sha256": "20656c41f2c00dbcf93a4891db47d68d363b9c58497591469f435beb0901a722",
+      "size": 315346184,
+      "notes": "v0.4.32: 新增独立 Web 网页端（零安装浏览器远控/终端/编码/聊天）；增强无头 Linux 客户端一键安装、状态诊断与端到端加密终端；全面加固桌面端、手机端终端/编码/工作区稳定性与超低延迟体验",
+      "pub_date": "2026-12-18T10:47:01.558Z",
       "upgrade": "ota",
       "mirrors": [
         {
-          "id": "s3",
-          "label": "国内高速",
-          "url": "https://s3.inping.com/ggremote/desktop/GGRemote_0.4.16_aarch64.dmg"
-        },
-        {
-          "id": "official",
+          "id": "origin",
           "label": "官网源站",
-          "url": "https://yachihu.cn/releases/desktop/GGRemote_0.4.16_aarch64.dmg"
+          "url": "https://yachihu.cn/releases/desktop/GGRemote_0.4.32_x64-setup.exe"
         },
         {
           "id": "r2",
           "label": "全球 CDN",
-          "url": "https://downapp.zippdesk.com/ggremote/desktop/GGRemote_0.4.16_aarch64.dmg"
+          "url": "https://downapp.zippdesk.com/ggremote/desktop/GGRemote_0.4.32_x64-setup.exe"
         },
         {
           "id": "github",
           "label": "GitHub",
-          "url": "https://github.com/miounet11/ggremote-remote-desktop/releases/download/v0.4.16/GGRemote_0.4.16_aarch64.dmg"
+          "url": "https://github.com/miounet11/ggremote-remote-desktop/releases/download/v0.4.32/GGRemote_0.4.32_x64-setup.exe"
         }
       ]
     },
     "android-arm64": {
       "product": "mobile",
-      "version": "0.4.16",
-      "min_version": "0.3.12",
-      "url": "https://s3.inping.com/ggremote/mobile/GGRemote-android-0.4.16.apk",
+      "version": "0.4.35",
+      "min_version": "0.4.20",
+      "url": "https://s3.inping.com/ggremote/mobile/GGRemote-android-0.4.35.apk",
+      "notes": "v0.4.35: 修复远控画面清晰度与延迟卡顿退化；重构群控视墙与悬浮小窗交互；精简加固远程终端工作区；手机端直触操控无鼠标原生重构",
+      "pub_date": "2026-12-19T13:52:05.312Z",
+      "upgrade": "apk",
+      "version_code": 4035,
+      "signer_sha256": "91913e69cbb4458e544e20393b23693a1431916e5d0923b610c822897100110b",
+      "sha256": "f1e7a319a99c7cdcbf6409779a2601a1ce3aee6a73855fe1362be8a333591fc6",
+      "size": 10471970,
       "mirrors": [
         {
-          "id": "s3",
-          "label": "国内高速",
-          "url": "https://s3.inping.com/ggremote/mobile/GGRemote-android-0.4.16.apk"
+          "id": "origin",
+          "label": "官网源站",
+          "url": "https://yachihu.cn/releases/mobile/GGRemote-android-0.4.35.apk"
         },
         {
           "id": "r2",
           "label": "全球 CDN",
-          "url": "https://downapp.zippdesk.com/ggremote/mobile/GGRemote-android-0.4.16.apk"
-        },
-        {
-          "id": "official",
-          "label": "官网源站",
-          "url": "https://yachihu.cn/releases/GGRemote-android.apk"
+          "url": "https://downapp.zippdesk.com/ggremote/mobile/GGRemote-android-0.4.35.apk"
         },
         {
           "id": "github",
           "label": "GitHub",
-          "url": "https://github.com/miounet11/ggremote-remote-desktop/releases/download/v0.4.16/GGRemote-android.apk"
+          "url": "https://github.com/miounet11/ggremote-remote-desktop/releases/download/v0.4.35/GGRemote-android-0.4.35.apk"
         }
-      ],
-      "sha256": "0eabb4f2c24d14613415e1abef5c868b068410dff701f7efcb301a0c1c152c37",
-      "size": 10435106,
-      "notes": "v0.4.16：同步升级至 0.4.16 平台版本，兼容云端私有网络与实时工作台生态，持续优化跨端连接流畅度与弱网恢复体验",
-      "pub_date": "2026-12-10T12:25:37.769Z",
-      "upgrade": "apk",
-      "version_code": 4016,
-      "signer_sha256": "91913e69cbb4458e544e20393b23693a1431916e5d0923b610c822897100110b"
+      ]
     },
     "ios": {
       "product": "mobile",
-      "version": "0.4.16",
+      "version": "0.4.35",
+      "min_version": "0.4.20",
       "url": "https://testflight.apple.com/join/jJmnGWFp",
-      "notes": "v0.4.16：支持 iPhone / iPad 远程桌面控制、多屏切换、剪贴板同步与文件传输（通过 Apple TestFlight 安装；App Store 同步审核中）。",
-      "pub_date": "2026-12-10T12:25:38.036Z",
+      "notes": "v0.4.35: 修复远控画面清晰度与延迟卡顿退化；重构群控视墙与悬浮小窗交互；精简加固远程终端工作区；手机端直触操控无鼠标原生重构（通过 Apple TestFlight 安装；App Store 同步审核中）",
+      "pub_date": "2026-12-19T13:52:05.590Z",
       "upgrade": "store_or_testflight"
     }
   }
