@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "version": "0.4.36",
+  "version": "0.5.0",
   "notes": "各平台独立发版：客户端只检查本机 platform（darwin/windows/linux），与手机/其它桌面架构版本号无关。",
-  "pub_date": "2026-12-19T15:48:36.121Z",
+  "pub_date": "2026-12-19T17:50:01.161Z",
   "platforms": {
     "windows-x86_64": {
       "version": "0.4.32",
@@ -15,14 +15,14 @@
       "pub_date": "2026-12-18T10:47:01.558Z"
     },
     "darwin-aarch64": {
-      "version": "0.4.36",
+      "version": "0.5.0",
       "min_version": "0.4.20",
-      "url": "https://s3.inping.com/ggremote/desktop/GGRemote_0.4.36_aarch64.dmg",
-      "signature": "YZi+DFMVx+Dkrv07vkZx8NBe2/zA/ey0KBrDDFK/ni/0gWiwaS3wu9BP65dkertJzqVPNsidVP51mzuO+/FeDQ==",
-      "sha256": "a6640a53b2945f45c280a274ad1b6b081e6a37107e16cbc6c6d08aa918ace771",
-      "size": 23904178,
-      "notes": "v0.4.36: 锁定用户设定分辨率不变量，彻底根治画面越用越糊；升级成熟编码码率、帧率与编解码器自适应方案",
-      "pub_date": "2026-12-19T15:48:36.121Z"
+      "url": "https://s3.inping.com/ggremote/desktop/GGRemote_0.5.0_aarch64.dmg",
+      "signature": "qP3Zo4wTY+b75/izzV0BLLhsjhIAjf/j79Dz9id6qPvRgQX3i0XzhvgSa7IFH7UlK2MLk/kpv6Qa7iQhtffLAg==",
+      "sha256": "7a2c7c075353adf85c5bf98b6664641692191e3d15df094c9bf4d1b10a4dfd7c",
+      "size": 23903210,
+      "notes": "v0.5.0: 帧级零分配热路径与 Apple Silicon NEON 像素内核、Reference Twin 差分与万次不变量验证、编译期线性状态安全守卫",
+      "pub_date": "2026-12-19T17:50:01.161Z"
     }
   }
 }

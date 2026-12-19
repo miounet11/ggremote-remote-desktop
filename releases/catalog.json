@@ -1,34 +1,34 @@
 {
   "schema": 1,
-  "updated": "2026-12-19T15:48:36.521Z",
+  "updated": "2026-12-19T17:50:01.530Z",
   "note": "Per-platform latest; desktop / android / ios versions are independent.",
   "channels": {
     "darwin-aarch64": {
       "product": "desktop",
-      "version": "0.4.36",
+      "version": "0.5.0",
       "min_version": "0.4.20",
-      "url": "https://s3.inping.com/ggremote/desktop/GGRemote_0.4.36_aarch64.dmg",
-      "signature": "YZi+DFMVx+Dkrv07vkZx8NBe2/zA/ey0KBrDDFK/ni/0gWiwaS3wu9BP65dkertJzqVPNsidVP51mzuO+/FeDQ==",
-      "sha256": "a6640a53b2945f45c280a274ad1b6b081e6a37107e16cbc6c6d08aa918ace771",
-      "size": 23904178,
-      "notes": "v0.4.36: 锁定用户设定分辨率不变量，彻底根治画面越用越糊；升级成熟编码码率、帧率与编解码器自适应方案",
-      "pub_date": "2026-12-19T15:48:36.121Z",
+      "url": "https://s3.inping.com/ggremote/desktop/GGRemote_0.5.0_aarch64.dmg",
+      "signature": "qP3Zo4wTY+b75/izzV0BLLhsjhIAjf/j79Dz9id6qPvRgQX3i0XzhvgSa7IFH7UlK2MLk/kpv6Qa7iQhtffLAg==",
+      "sha256": "7a2c7c075353adf85c5bf98b6664641692191e3d15df094c9bf4d1b10a4dfd7c",
+      "size": 23903210,
+      "notes": "v0.5.0: 帧级零分配热路径与 Apple Silicon NEON 像素内核、Reference Twin 差分与万次不变量验证、编译期线性状态安全守卫",
+      "pub_date": "2026-12-19T17:50:01.161Z",
       "upgrade": "ota",
       "mirrors": [
         {
           "id": "origin",
           "label": "官网源站",
-          "url": "https://yachihu.cn/releases/desktop/GGRemote_0.4.36_aarch64.dmg"
+          "url": "https://yachihu.cn/releases/desktop/GGRemote_0.5.0_aarch64.dmg"
         },
         {
           "id": "r2",
           "label": "全球 CDN",
-          "url": "https://downapp.zippdesk.com/ggremote/desktop/GGRemote_0.4.36_aarch64.dmg"
+          "url": "https://downapp.zippdesk.com/ggremote/desktop/GGRemote_0.5.0_aarch64.dmg"
         },
         {
           "id": "github",
           "label": "GitHub",
-          "url": "https://github.com/miounet11/ggremote-remote-desktop/releases/download/v0.4.36/GGRemote_0.4.36_aarch64.dmg"
+          "url": "https://github.com/miounet11/ggremote-remote-desktop/releases/download/v0.5.0/GGRemote_0.5.0_aarch64.dmg"
         }
       ]
     },
@@ -63,41 +63,41 @@
     },
     "android-arm64": {
       "product": "mobile",
-      "version": "0.4.36",
+      "version": "0.5.0",
       "min_version": "0.4.20",
-      "url": "https://s3.inping.com/ggremote/mobile/GGRemote-android-0.4.36.apk",
-      "notes": "v0.4.36: 锁定用户设定分辨率不变量，彻底根治画面越用越糊；升级成熟编码码率、帧率与编解码器自适应方案",
-      "pub_date": "2026-12-19T15:48:36.234Z",
+      "url": "https://s3.inping.com/ggremote/mobile/GGRemote-android-0.5.0.apk",
+      "notes": "v0.5.0: 帧级零分配热路径与 Apple Silicon NEON 像素内核、Reference Twin 差分与万次不变量验证、编译期线性状态安全守卫",
+      "pub_date": "2026-12-19T17:50:01.271Z",
       "upgrade": "apk",
-      "version_code": 4036,
+      "version_code": 5000,
       "signer_sha256": "91913e69cbb4458e544e20393b23693a1431916e5d0923b610c822897100110b",
-      "sha256": "f4205c157f3779705262b17798f9cd0ed9cb58e2c6c9f42171dc377d01db1a2b",
+      "sha256": "0be3d5566f9a41c26276b7b3e7e86662927c2d765909bf0ce32701afcb55a04f",
       "size": 10467874,
       "mirrors": [
         {
           "id": "origin",
           "label": "官网源站",
-          "url": "https://yachihu.cn/releases/mobile/GGRemote-android-0.4.36.apk"
+          "url": "https://yachihu.cn/releases/mobile/GGRemote-android-0.5.0.apk"
         },
         {
           "id": "r2",
           "label": "全球 CDN",
-          "url": "https://downapp.zippdesk.com/ggremote/mobile/GGRemote-android-0.4.36.apk"
+          "url": "https://downapp.zippdesk.com/ggremote/mobile/GGRemote-android-0.5.0.apk"
         },
         {
           "id": "github",
           "label": "GitHub",
-          "url": "https://github.com/miounet11/ggremote-remote-desktop/releases/download/v0.4.36/GGRemote-android-0.4.36.apk"
+          "url": "https://github.com/miounet11/ggremote-remote-desktop/releases/download/v0.5.0/GGRemote-android-0.5.0.apk"
         }
       ]
     },
     "ios": {
       "product": "mobile",
-      "version": "0.4.36",
+      "version": "0.5.0",
       "min_version": "0.4.20",
       "url": "https://testflight.apple.com/join/jJmnGWFp",
-      "notes": "v0.4.36: 锁定用户设定分辨率不变量，彻底根治画面越用越糊；升级成熟编码码率、帧率与编解码器自适应方案（通过 Apple TestFlight 安装；App Store 同步审核中）",
-      "pub_date": "2026-12-19T15:48:36.521Z",
+      "notes": "v0.5.0: 帧级零分配热路径与 Apple Silicon NEON 像素内核、Reference Twin 差分与万次不变量验证、编译期线性状态安全守卫（通过 Apple TestFlight 安装；App Store 同步审核中）",
+      "pub_date": "2026-12-19T17:50:01.530Z",
       "upgrade": "store_or_testflight"
     }
   }
