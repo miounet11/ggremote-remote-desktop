@@ -6,12 +6,12 @@
 
 **随时随地，如临本机 · P2P 直连优先 · 端到端加密 · 公开公测免费 · 零广告**
 
-[![Version](https://img.shields.io/badge/Desktop-v0.4.16-2563eb?style=flat-square)](https://github.com/miounet11/ggremote-remote-desktop/releases/latest)
-[![Android](https://img.shields.io/badge/Android-v0.4.16-16a34a?style=flat-square)](https://github.com/miounet11/ggremote-remote-desktop/releases/latest)
-[![iOS](https://img.shields.io/badge/iOS-v0.4.16_TestFlight-0284c7?style=flat-square)](https://testflight.apple.com/join/jJmnGWFp)
+[![Version](https://img.shields.io/badge/Desktop-v0.5.3-2563eb?style=flat-square)](https://github.com/miounet11/ggremote-remote-desktop/releases/latest)
+[![Android](https://img.shields.io/badge/Android-v0.5.3-16a34a?style=flat-square)](https://github.com/miounet11/ggremote-remote-desktop/releases/latest)
+[![iOS](https://img.shields.io/badge/iOS-v0.5.3_TestFlight-0284c7?style=flat-square)](https://testflight.apple.com/join/jJmnGWFp)
 [![Platforms](https://img.shields.io/badge/Platforms-Windows%20%7C%20macOS%20%7C%20Android%20%7C%20iOS-0f172a?style=flat-square)](#官方下载四线路)
 [![P2P](https://img.shields.io/badge/Transport-P2P%20WebRTC%20%2B%20E2EE-7c3aed?style=flat-square)](docs/security.md)
-[![Official Site](https://img.shields.io/badge/官网-yachihu.cn-0284c7?style=flat-square)](https://yachihu.cn/)
+[![Official Site](https://img.shields.io/badge/官网-www.ggremote.com-0284c7?style=flat-square)](https://www.ggremote.com/)
 
 [简体中文](README.md) | [English](README.en.md) · [官方下载](#官方下载四线路) · [更新日志](CHANGELOG.md) · [常见问题 FAQ](docs/faq.md) · [安全说明](docs/security.md)
 
@@ -35,11 +35,17 @@
 
 | 平台 | 最新版本 | 系统要求 | 安装包大小 | 官方下载（国内高速 / 全球 CDN / 官网源站 / GitHub） | 签名与校验 |
 | :--- | :---: | :--- | :---: | :--- | :--- |
-| **Windows (x64)** | `v0.4.16` | Windows 10 / 11 (64 位，内置运行环境) | `299.9 MB` (`314,502,728` B) | [国内高速](https://s3.inping.com/ggremote/desktop/GGRemote_0.4.16_x64-setup.exe) · [全球 CDN](https://downapp.zippdesk.com/ggremote/desktop/GGRemote_0.4.16_x64-setup.exe) · [官网源站](https://yachihu.cn/releases/desktop/GGRemote_0.4.16_x64-setup.exe) · [GitHub](https://github.com/miounet11/ggremote-remote-desktop/releases/download/v0.4.16/GGRemote_0.4.16_x64-setup.exe) | EV 双签名 (DigiCert 时间戳) · [校验](CHECKSUMS.txt) |
-| **macOS (Apple Silicon)** | `v0.4.16` | macOS 13.0 Ventura 及以上 (M1 / M2 / M3 / M4) | `21.5 MB` (`22,527,241` B) | [国内高速](https://s3.inping.com/ggremote/desktop/GGRemote_0.4.16_aarch64.dmg) · [全球 CDN](https://downapp.zippdesk.com/ggremote/desktop/GGRemote_0.4.16_aarch64.dmg) · [官网源站](https://yachihu.cn/releases/desktop/GGRemote_0.4.16_aarch64.dmg) · [GitHub](https://github.com/miounet11/ggremote-remote-desktop/releases/download/v0.4.16/GGRemote_0.4.16_aarch64.dmg) | Apple Developer ID + 官方公证 Staple · [校验](CHECKSUMS.txt) |
-| **Android (ARM64)** | `v0.4.16` | Android 8.0 及以上（兼容 WebView Chrome 79+ 老机型） | `10.0 MB` (`10,435,106` B) | [国内高速](https://s3.inping.com/ggremote/mobile/GGRemote-android-0.4.16.apk) · [全球 CDN](https://downapp.zippdesk.com/ggremote/mobile/GGRemote-android-0.4.16.apk) · [官网源站](https://yachihu.cn/releases/GGRemote-android.apk) · [GitHub](https://github.com/miounet11/ggremote-remote-desktop/releases/download/v0.4.16/GGRemote-android.apk) | APK v2 + v3 签名 · 16 KiB 对齐 · [校验](CHECKSUMS.txt) |
-| **iOS / iPadOS** | `v0.4.16` | iOS / iPadOS 13.0 及以上 | App Store 审核中 | [TestFlight 公测](https://testflight.apple.com/join/jJmnGWFp) · [App Store](https://apps.apple.com/app/id6798157639) | Apple 官方签名分发 · [安装说明](https://yachihu.cn/releases/ios-guide.html) |
+| **Windows (x64)** | `v0.5.3` | Windows 10 / 11 (64 位) | `17.4 MB` (`18,278,000` B) | [国内高速](https://s3.inping.com/ggremote/desktop/GGRemote_0.5.3_x64-setup.exe) · [全球 CDN](https://downapp.zippdesk.com/ggremote/desktop/GGRemote_0.5.3_x64-setup.exe) · [官网源站](https://yachihu.cn/releases/desktop/GGRemote_0.5.3_x64-setup.exe) · [GitHub](https://github.com/miounet11/ggremote-remote-desktop/releases/download/v0.5.3/GGRemote_0.5.3_x64-setup.exe) | 代码签名 · [校验](CHECKSUMS.txt) |
+| **macOS (Apple Silicon)** | `v0.5.3` | macOS 13.0 Ventura 及以上 (M1 / M2 / M3 / M4) | `22.8 MB` (`23,940,746` B) | [国内高速](https://s3.inping.com/ggremote/desktop/GGRemote_0.5.3_aarch64.dmg) · [全球 CDN](https://downapp.zippdesk.com/ggremote/desktop/GGRemote_0.5.3_aarch64.dmg) · [官网源站](https://yachihu.cn/releases/desktop/GGRemote_0.5.3_aarch64.dmg) · [GitHub](https://github.com/miounet11/ggremote-remote-desktop/releases/download/v0.5.3/GGRemote_0.5.3_aarch64.dmg) | Apple Developer ID + 官方公证 · [校验](CHECKSUMS.txt) |
+| **Android (ARM64)** | `v0.5.3` | Android 8.0 及以上 | `10.0 MB` (`10,484,258` B) | [国内高速](https://s3.inping.com/ggremote/mobile/GGRemote-android-0.5.3.apk) · [全球 CDN](https://downapp.zippdesk.com/ggremote/mobile/GGRemote-android-0.5.3.apk) · [官网源站](https://yachihu.cn/releases/mobile/GGRemote-android-0.5.3.apk) · [GitHub](https://github.com/miounet11/ggremote-remote-desktop/releases/download/v0.5.3/GGRemote-android-0.5.3.apk) | APK 签名 · [校验](CHECKSUMS.txt) |
+| **iOS / iPadOS** | `v0.5.3` | iOS / iPadOS 13.0 及以上 | TestFlight build 50301 | [TestFlight 安装](https://testflight.apple.com/join/jJmnGWFp) · [官网下载页](https://www.ggremote.com/download) | Apple 官方分发 |
 
+### 包管理器一键安装（Homebrew / Scoop）
+
+- **macOS (Apple Silicon · Homebrew)**：`brew tap miounet11/tap && brew install --cask miounet11/tap/ggremote`
+- **Windows (x64 · Scoop)**：`scoop bucket add miounet11 https://github.com/miounet11/scoop-bucket && scoop install miounet11/ggremote`
+
+- 官方网站：[https://www.ggremote.com/](https://www.ggremote.com/)
 - 全量版本元数据清单：[releases/catalog.json](releases/catalog.json) · 在线状态页：[https://yachihu.cn/status.html](https://yachihu.cn/status.html)
 
 ---
