@@ -24,9 +24,9 @@
   </Company_Info>
   <Program_Info>
     <Program_Name>GG远程 (GG Remote)</Program_Name>
-    <Program_Version>0.5.7</Program_Version>
+    <Program_Version>0.5.12</Program_Version>
     <Program_Release_Month>12</Program_Release_Month>
-    <Program_Release_Day>22</Program_Release_Day>
+    <Program_Release_Day>24</Program_Release_Day>
     <Program_Release_Year>2026</Program_Release_Year>
     <Program_Cost_Dollars>0.00</Program_Cost_Dollars>
     <Program_Cost_Other_Code>CNY</Program_Cost_Other_Code>
@@ -37,15 +37,15 @@
     <Program_OS_Support>Windows 10, Windows 11, Mac OS X, Linux, Android, iPhone, iPad</Program_OS_Support>
     <Program_Language>ChineseSimplified,English,Japanese</Program_Language>
     <File_Info>
-      <Filename_Versioned>GGRemote_0.5.7_x64-setup.exe</Filename_Versioned>
-      <File_Size_Bytes>18060384</File_Size_Bytes>
-      <File_Size_K>17637</File_Size_K>
-      <File_Size_MB>17.2</File_Size_MB>
+      <Filename_Versioned>GGRemote_0.5.12_x64-setup.exe</Filename_Versioned>
+      <File_Size_Bytes>18088104</File_Size_Bytes>
+      <File_Size_K>17664</File_Size_K>
+      <File_Size_MB>17.3</File_Size_MB>
     </File_Info>
     <Expire_Info>
       <Has_Expire_Info>N</Has_Expire_Info>
     </Expire_Info>
-    <Program_Change_Info>v0.5.7 (2026-12-22 Beijing time): smoother, sharper remote control; fixed cross-device copy and paste of files and folders, and interaction issues in fullscreen and 1:1 scale; fixed mobile long-press drag, selection and window drag; fixed virtual left button and scroll wheel sticking after sliding out, live screenshot, middle-button and wheel cursor init, and leftover modifier keys after hiding the soft keyboard; simplified desktop and mobile UI, with one-step direct connect and one-click power-on on the mobile home screen. Windows SHA-256 df6332fb143e110c7056c86b91d4a467aff53dd581dc0495a944272495104fa9.</Program_Change_Info>
+    <Program_Change_Info>v0.5.12 (2026-12-24 Beijing time): clearer, smoother picture with fewer dropped frames and less blur on weak networks; faster public connections by preferring reachable IPv6 direct links; dynamic error correction that adapts to live network conditions to reduce stutter. Windows SHA-256 bd56b7047a0aa384f060c1ebe1c45397a423d967077a6c246a77a6f56dbca626.</Program_Change_Info>
     <Program_Category_Class>Network &amp; Internet::Remote Computing</Program_Category_Class>
     <Program_Specific_Category>Remote Desktop / Remote Access</Program_Specific_Category>
     <Program_System_Requirements>Windows 10/11 x64; macOS on Apple silicon (notarized DMG); Android ARM64; iOS/iPadOS via TestFlight; Linux headless host deployment guide. Internet connection required.</Program_System_Requirements>
@@ -60,10 +60,10 @@
       <Application_XML_File_URL>https://raw.githubusercontent.com/miounet11/ggremote-remote-desktop/main/press-kit/ggremote-pad.xml</Application_XML_File_URL>
     </Application_URLs>
     <Download_URLs>
-      <Primary_Download_URL>https://s3.inping.com/ggremote/desktop/GGRemote_0.5.7_x64-setup.exe</Primary_Download_URL>
+      <Primary_Download_URL>https://s3.inping.com/ggremote/desktop/GGRemote_0.5.12_x64-setup.exe</Primary_Download_URL>
       <Secondary_Download_URL>https://www.ggremote.com/download</Secondary_Download_URL>
-      <Additional_Download_URL_1>https://s3.inping.com/ggremote/desktop/GGRemote_0.5.7_aarch64.dmg</Additional_Download_URL_1>
-      <Additional_Download_URL_2>https://s3.inping.com/ggremote/mobile/GGRemote-android-0.5.7.apk</Additional_Download_URL_2>
+      <Additional_Download_URL_1>https://s3.inping.com/ggremote/desktop/GGRemote_0.5.12_aarch64.dmg</Additional_Download_URL_1>
+      <Additional_Download_URL_2>https://s3.inping.com/ggremote/mobile/GGRemote-android-0.5.12.apk</Additional_Download_URL_2>
     </Download_URLs>
   </Web_Info>
   <Program_Descriptions>
@@ -83,7 +83,7 @@
 
 安全：全链路端到端加密，TOTP 两步验证，零广告。更新支持官网源站、全球 CDN、GitHub 等多条线路。
 
-当前版本：macOS、Windows、Android、iOS 均为 v0.5.7（各平台独立发版）。
+当前版本：macOS、Windows、Android、iOS 均为 v0.5.12（各平台独立发版）。
 
 价格：提供个人免费版与付费会员；官网不同页面价格标注不一致，请以 https://www.ggremote.com/pricing 为准。2027-01-01 前注册可领取性能版时长，最高 360 天。
 
@@ -105,7 +105,7 @@ Coding and operations: GG Term v2 independent encrypted remote terminal where Ct
 
 Security: end-to-end encryption, TOTP two-factor authentication, zero ads. Updates are served from several mirrors including the official origin, global CDN and GitHub.
 
-Current version: v0.5.7 on macOS, Windows, Android and iOS (platforms are released independently).
+Current version: v0.5.12 on macOS, Windows, Android and iOS (platforms are released independently).
 
 Pricing: a free personal tier and paid memberships are offered; official pages currently show different prices, so check https://www.ggremote.com/pricing. Before 2027-01-01, new registrations can receive Performance plan time, up to 360 days.
 
@@ -113,31 +113,31 @@ Download: https://www.ggremote.com/download</Char_Desc_2000>
     </English>
   </Program_Descriptions>
   <Publisher_Platform_Files>
-    <Note>Extension block (not part of core PAD 4.0). Sizes and SHA-256 were verified by downloading each official file on 2026-12-22.</Note>
+    <Note>Extension block (not part of core PAD 4.0). Sizes and SHA-256 were verified by downloading each official file on 2026-12-24.</Note>
     <File>
       <Platform>Windows x64 installer</Platform>
-      <Version>0.5.7</Version>
-      <URL>https://s3.inping.com/ggremote/desktop/GGRemote_0.5.7_x64-setup.exe</URL>
-      <Size_Bytes>18060384</Size_Bytes>
-      <SHA256>df6332fb143e110c7056c86b91d4a467aff53dd581dc0495a944272495104fa9</SHA256>
+      <Version>0.5.12</Version>
+      <URL>https://s3.inping.com/ggremote/desktop/GGRemote_0.5.12_x64-setup.exe</URL>
+      <Size_Bytes>18088104</Size_Bytes>
+      <SHA256>bd56b7047a0aa384f060c1ebe1c45397a423d967077a6c246a77a6f56dbca626</SHA256>
     </File>
     <File>
       <Platform>macOS Apple silicon DMG</Platform>
-      <Version>0.5.7</Version>
-      <URL>https://s3.inping.com/ggremote/desktop/GGRemote_0.5.7_aarch64.dmg</URL>
-      <Size_Bytes>20504676</Size_Bytes>
-      <SHA256>d9a807f79b707798b06c39386b43f9cccc994a060ffd89d1f576266186bdb508</SHA256>
+      <Version>0.5.12</Version>
+      <URL>https://s3.inping.com/ggremote/desktop/GGRemote_0.5.12_aarch64.dmg</URL>
+      <Size_Bytes>20522657</Size_Bytes>
+      <SHA256>6e5e0798ee059bd02f858677ce04060fa4b277ae6103d61f39691f3f09c7c8d3</SHA256>
     </File>
     <File>
       <Platform>Android ARM64 APK</Platform>
-      <Version>0.5.7</Version>
-      <URL>https://s3.inping.com/ggremote/mobile/GGRemote-android-0.5.7.apk</URL>
-      <Size_Bytes>10492450</Size_Bytes>
-      <SHA256>7f6228fd9471314c7eaf98f715048a529cac6fe5e9e5abd13cdf681ffaaf6812</SHA256>
+      <Version>0.5.12</Version>
+      <URL>https://s3.inping.com/ggremote/mobile/GGRemote-android-0.5.12.apk</URL>
+      <Size_Bytes>10521122</Size_Bytes>
+      <SHA256>26393e448d07d2d1b2d87b04313dfe7d36092185ef9aac1b7a25d86b4bb0f8db</SHA256>
     </File>
     <File>
       <Platform>iOS/iPadOS (TestFlight)</Platform>
-      <Version>0.5.7</Version>
+      <Version>0.5.12</Version>
       <URL>https://testflight.apple.com/join/jJmnGWFp</URL>
       <Size_Bytes>n/a</Size_Bytes>
       <SHA256>n/a</SHA256>
