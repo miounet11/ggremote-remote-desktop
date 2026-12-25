@@ -62,8 +62,8 @@
     <Download_URLs>
       <Primary_Download_URL>https://s3.inping.com/ggremote/desktop/GGRemote_0.5.12_x64-setup.exe</Primary_Download_URL>
       <Secondary_Download_URL>https://www.ggremote.com/download</Secondary_Download_URL>
-      <Additional_Download_URL_1>https://s3.inping.com/ggremote/desktop/GGRemote_0.5.15_aarch64.dmg</Additional_Download_URL_1>
-      <Additional_Download_URL_2>https://s3.inping.com/ggremote/mobile/GGRemote-android-0.5.13.apk</Additional_Download_URL_2>
+      <Additional_Download_URL_1>https://s3.inping.com/ggremote/desktop/GGRemote_0.5.16_aarch64.dmg</Additional_Download_URL_1>
+      <Additional_Download_URL_2>https://s3.inping.com/ggremote/mobile/GGRemote-android-0.5.16.apk</Additional_Download_URL_2>
     </Download_URLs>
   </Web_Info>
   <Program_Descriptions>
@@ -83,7 +83,7 @@
 
 安全：全链路端到端加密，TOTP 两步验证，零广告。更新支持官网源站、全球 CDN、GitHub 等多条线路。
 
-当前版本：macOS 为 v0.5.15，Android、iOS 为 v0.5.13，Windows 为 v0.5.12（各平台独立发版）。
+当前版本：macOS、Android、iOS 为 v0.5.16，Windows 为 v0.5.12（各平台独立发版）。
 
 价格：提供个人免费版与付费会员；官网不同页面价格标注不一致，请以 https://www.ggremote.com/pricing 为准。2027-01-01 前注册可领取性能版时长，最高 360 天。
 
@@ -105,7 +105,7 @@ Coding and operations: GG Term v2 independent encrypted remote terminal where Ct
 
 Security: end-to-end encryption, TOTP two-factor authentication, zero ads. Updates are served from several mirrors including the official origin, global CDN and GitHub.
 
-Current version: v0.5.15 on macOS; v0.5.13 on Android and iOS; v0.5.12 on Windows (platforms are released independently).
+Current version: v0.5.16 on macOS, Android and iOS; v0.5.12 on Windows (platforms are released independently).
 
 Pricing: a free personal tier and paid memberships are offered; official pages currently show different prices, so check https://www.ggremote.com/pricing. Before 2027-01-01, new registrations can receive Performance plan time, up to 360 days.
 
@@ -113,7 +113,7 @@ Download: https://www.ggremote.com/download</Char_Desc_2000>
     </English>
   </Program_Descriptions>
   <Publisher_Platform_Files>
-    <Note>Extension block (not part of core PAD 4.0). Sizes and SHA-256 were verified by downloading each official file on 2026-12-24.</Note>
+    <Note>Extension block (not part of core PAD 4.0). Sizes and SHA-256 were verified by downloading each official file on 2026-12-25.</Note>
     <File>
       <Platform>Windows x64 installer</Platform>
       <Version>0.5.12</Version>
@@ -123,21 +123,21 @@ Download: https://www.ggremote.com/download</Char_Desc_2000>
     </File>
     <File>
       <Platform>macOS Apple silicon DMG</Platform>
-      <Version>0.5.15</Version>
-      <URL>https://s3.inping.com/ggremote/desktop/GGRemote_0.5.15_aarch64.dmg</URL>
-      <Size_Bytes>20527702</Size_Bytes>
-      <SHA256>cc9afcb80345d838b3d9977c148b2508fc76dcade58dded40ffb913894777e7b</SHA256>
+      <Version>0.5.16</Version>
+      <URL>https://s3.inping.com/ggremote/desktop/GGRemote_0.5.16_aarch64.dmg</URL>
+      <Size_Bytes>20550722</Size_Bytes>
+      <SHA256>467f813dd6294c18f0b311c64198426fe4fb0eea53f957f125bb78e9130a546f</SHA256>
     </File>
     <File>
       <Platform>Android ARM64 APK</Platform>
-      <Version>0.5.13</Version>
-      <URL>https://s3.inping.com/ggremote/mobile/GGRemote-android-0.5.13.apk</URL>
-      <Size_Bytes>10525218</Size_Bytes>
-      <SHA256>f2556138229a55f7c987a5a256930a13296ccfd11ff5e86fc4248cfd3f85b801</SHA256>
+      <Version>0.5.16</Version>
+      <URL>https://s3.inping.com/ggremote/mobile/GGRemote-android-0.5.16.apk</URL>
+      <Size_Bytes>10557986</Size_Bytes>
+      <SHA256>6cdce56b60902d2f1fcee519a06281649e21cc4ffb9889df33aa8045cea93cdb</SHA256>
     </File>
     <File>
       <Platform>iOS/iPadOS (TestFlight)</Platform>
-      <Version>0.5.13</Version>
+      <Version>0.5.16</Version>
       <URL>https://testflight.apple.com/join/jJmnGWFp</URL>
       <Size_Bytes>n/a</Size_Bytes>
       <SHA256>n/a</SHA256>
