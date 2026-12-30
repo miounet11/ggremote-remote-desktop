@@ -1,4 +1,4 @@
-# GGRemote desktop macOS v0.6.0 / Windows v0.6.0 / Android v0.6.0 SHA-256 Checksums
-9789f2ed6081ef5d3b4aedd0684a1b9c16d8d98ee01f312f1bfae2477db6ab0b  GGRemote_0.6.0_x64-setup.exe
-0abf9eef30487670192a7c986f13d41961683a2f88c0f9b68a6f5a3039a33a89  GGRemote_0.6.0_aarch64.dmg
-0ecc597cf7270d8e9cf3b6285350febe2d83baf8506a32eed2583b6b5cb49156  GGRemote-android-0.6.0.apk
+# GGRemote desktop macOS v0.6.1 / Windows v0.6.1 / Android v0.6.1 SHA-256 Checksums
+1a4494c624d9f27cac2c302a6582c436339f52b60eaf0a8f7c19942d7e87fe34  GGRemote_0.6.1_x64-setup.exe
+f441156ae4e014de3d2d048bf7c66bbe315cc0d5432091c1c07930a6c9f124ee  GGRemote_0.6.1_aarch64.dmg
+8510bfba0153da31574bd0bf78979cf421a97e1f6429ea3dbba24d3cc85e8525  GGRemote-android-0.6.1.apk
